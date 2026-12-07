@@ -190,15 +190,45 @@ export function recentBands(n = 3) {
 export function roundHalf(x) { return Math.round(x * 2) / 2; }
 
 /** IELTS overall: mean of four, .25 rounds up to .5 and .75 rounds up to the next band. */
-export function overallBand(bands) {
-  const vals = SKILLS.map((s) => bands[s]);
-  if (vals.some((v) => typeof v !== 'number')) return null;
-  const mean = vals.reduce((a, b) => a + b, 0) / 4;
+function ieltsRound(mean) {
   const floor = Math.floor(mean);
   const frac = mean - floor;
   if (frac < 0.25) return floor;
   if (frac < 0.75) return floor + 0.5;
   return floor + 1;
+}
+
+export function overallBand(bands) {
+  const vals = SKILLS.map((s) => bands[s]);
+  if (vals.some((v) => typeof v !== 'number')) return null;
+  return ieltsRound(vals.reduce((a, b) => a + b, 0) / 4);
+}
+
+/**
+ * Overall estimate from whatever sections have a band.
+ * Returns { band, partial, missing: [skills] } or null when nothing is measured.
+ */
+export function estimateOverall(bands) {
+  const have = SKILLS.filter((s) => typeof bands[s] === 'number');
+  if (!have.length) return null;
+  const band = ieltsRound(have.reduce((a, s) => a + bands[s], 0) / have.length);
+  return { band, partial: have.length < 4, missing: SKILLS.filter((s) => typeof bands[s] !== 'number') };
+}
+
+/** Common European Framework (CEFR) level for an IELTS band. */
+export function cefr(band) {
+  if (typeof band !== 'number') return null;
+  if (band >= 8.5) return 'C2';
+  if (band >= 7) return 'C1';
+  if (band >= 5.5) return 'B2';
+  if (band >= 4) return 'B1';
+  return 'A2';
+}
+
+/** How far a band is towards the goal: { pct (0-100), gap (bands still needed) }. */
+export function goalProgress(band, target) {
+  if (typeof band !== 'number' || !target) return null;
+  return { pct: Math.max(0, Math.min(100, Math.round((band / target) * 100))), gap: Math.max(0, Math.round((target - band) * 2) / 2) };
 }
 
 export function countType(type) {

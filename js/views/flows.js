@@ -3,7 +3,8 @@ import { h, svgIcon, fmtBand, shuffle } from '../ui.js';
 import { t } from '../i18n.js';
 import { load, academicWords } from '../data.js';
 import { rawToBand, analyseSpeaking } from '../scoring.js';
-import { addAttempt, overallBand, update, getState, SKILLS } from '../store.js';
+import { addAttempt, overallBand, estimateOverall, update, getState, SKILLS } from '../store.js';
+import { levelSummary } from '../components/level.js';
 import { celebration } from '../components/finish.js';
 import * as Listening from './listening.js';
 import * as Reading from './reading.js';
@@ -68,9 +69,11 @@ function runFlow(root, { kind, title, intro, sections, onFinish, ctx }) {
     const weakest = SKILLS.filter((s) => typeof bands[s] === 'number' && bands[s] < st.profile.targetSection).sort((a, b) => bands[a] - bands[b])[0];
     const advice = unmeasured.length ? t('flow.measure', { skills: unmeasured.map((s) => LABEL[s]).join(', ') })
       : weakest ? t('flow.focus', { skill: LABEL[weakest] }) : t('flow.allOnTarget');
+    const est = estimateOverall(bands);
     root.append(head(),
-      celebration({ title: kind === 'mock' ? t('flow.mockDone') : t('flow.diagDone'), band: ov === null ? undefined : ov,
-        line: ov === null ? t('flow.partial') : t('flow.overallLine', { target: fmtBand(st.profile.targetOverall) }), result }),
+      celebration({ title: kind === 'mock' ? t('flow.mockDone') : t('flow.diagDone'), band: est ? est.band : undefined,
+        line: !est ? t('flow.partial') : est.partial ? t('flow.partialLine') : t('flow.overallLine', { target: fmtBand(st.profile.targetOverall) }), result }),
+      h('div', { style: { marginTop: '16px' } }, levelSummary(bands, st.profile.targetOverall)),
       h('div', { class: 'grid grid-4', style: { marginTop: '16px' } }, SKILLS.map((s) => h('div', { class: `tile ${TILE[s]}` },
         h('span', { class: 'tile-band' }, fmtBand(bands[s])), h('h3', {}, LABEL[s]),
         h('p', {}, typeof bands[s] === 'number' ? (bands[s] >= st.profile.targetSection ? t('flow.onTarget') : t('flow.below', { n: fmtBand(st.profile.targetSection - bands[s]) })) : t('flow.skipped'))))),
@@ -98,7 +101,8 @@ export async function renderDiagnostic(ctx) {
     ],
     onFinish: (bands, overall, minutes) => {
       update((s) => { s.diagnosticDone = true; });
-      return addAttempt({ type: 'diagnostic', itemId: 'diagnostic', band: overall, minutes, estimated: true, details: { bands, overall } }, 100);
+      const est = estimateOverall(bands);
+      return addAttempt({ type: 'diagnostic', itemId: 'diagnostic', band: est ? est.band : null, minutes, estimated: true, details: { bands, overall, partial: !!(est && est.partial) } }, 100);
     }
   });
   return root;
@@ -125,7 +129,10 @@ export async function renderMock(ctx) {
       { skill: 'writing', desc: 'Task 1 + Task 2 · 60 min', start: (el, done, c) => Writing.run(el, { tasks: [{ ...t1, task: 1 }, { ...t2, task: 2 }], minutes: 60, exam: true, phrases: null, ctx: c, onDone: (r) => done(Writing.combineWriting(r.results[0].analysis.band, r.results[1].analysis.band), r.minutes) }) },
       { skill: 'speaking', desc: '11–14 min', start: (el, done, c) => Speaking.run(el, { items: [...topic.questions.map((q) => ({ part: 1, q, max: 60 })), { part: 2, q: card.title, card, prep: 60, max: 120 }, ...card.part3.map((q) => ({ part: 3, q, max: 90 }))], ctx: c, onDone: async (r) => { const a = analyseSpeaking(r.answers, await academicWords()); done(a.band ?? null, r.minutes); } }) }
     ],
-    onFinish: (bands, overall, minutes) => addAttempt({ type: 'mock', itemId: `mock:${lt.id}:${rt.id}`, band: overall, minutes, estimated: true, details: { bands, overall } }, 200)
+    onFinish: (bands, overall, minutes) => {
+      const est = estimateOverall(bands);
+      return addAttempt({ type: 'mock', itemId: `mock:${lt.id}:${rt.id}`, band: est ? est.band : null, minutes, estimated: true, details: { bands, overall, partial: !!(est && est.partial) } }, 200);
+    }
   });
   return root;
 }

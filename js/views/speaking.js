@@ -167,7 +167,7 @@ export function run(container, { items, onDone, ctx }) {
     const transcriptEl = h('div', { class: 'transcript', 'aria-live': 'polite' }, h('span', { class: 'muted' }, t('speak.transcriptHere')));
     const typedArea = typed ? h('textarea', { class: 'editor', style: { minHeight: '140px' }, placeholder: t('speak.typeHere') }) : null;
     const nav = h('div', { class: 'btn-row' });
-    let recording = false; let t0 = 0; let last = null;
+    let recording = false; let t0 = 0; let last = null; let fallback = null;
 
     const mic = h('button', { class: 'mic-btn', 'aria-label': t('speak.tapToStart'), onclick: toggle }, svgIcon('speaking'));
     const zone = h('div', { class: 'mic-zone' }, mic, label, level, elapsed);
@@ -196,8 +196,8 @@ export function run(container, { items, onDone, ctx }) {
             },
             onLevel: (v) => { level.firstChild.style.width = `${Math.round(v * 100)}%`; },
             onError: (code) => {
-              if (code === 'mic-denied') toast(t('speak.micDenied'), 5000);
-              else if (code.startsWith('stt-network')) toast(t('speak.sttNetwork'), 5000);
+              const msg = { 'mic-denied': 'speak.micDenied', 'stt-denied': 'speak.sttDenied', 'mic-error': 'speak.micError', 'stt-network': 'speak.sttNetwork', 'stt-lang': 'speak.sttLang' }[code];
+              if (msg) toast(t(msg), 6000);
             }
           });
         } catch (e) { toast(t('speak.micDenied'), 5000); }
@@ -220,7 +220,13 @@ export function run(container, { items, onDone, ctx }) {
         last = res;
         if (!typed) {
           transcriptEl.innerHTML = '';
-          transcriptEl.append(res.transcript ? h('span', {}, res.transcript) : h('span', { class: 'muted' }, t('speak.nothingHeard')));
+          if (res.transcript) transcriptEl.append(h('span', {}, res.transcript));
+          else {
+            // Recognition heard nothing (blocked mic, no Siri/dictation, noisy room):
+            // let the learner type what they said so the answer still counts.
+            fallback = h('textarea', { class: 'editor', style: { minHeight: '120px' }, placeholder: t('speak.typeHere'), 'aria-label': t('speak.typeHere') });
+            transcriptEl.append(h('p', { class: 'small', style: { margin: '0 0 8px', fontWeight: 700 } }, t('speak.fallback')), fallback);
+          }
         }
         showNav();
       }
@@ -230,7 +236,7 @@ export function run(container, { items, onDone, ctx }) {
       nav.innerHTML = '';
       if (last && last.audioUrl) nav.append(h('audio', { controls: true, src: last.audioUrl, style: { width: '100%' } }));
       nav.append(
-        h('button', { class: 'btn btn-ghost', onclick: () => { last = null; nav.innerHTML = ''; label.textContent = t('speak.tapToStart'); transcriptEl.innerHTML = ''; transcriptEl.append(h('span', { class: 'muted' }, t('speak.transcriptHere'))); } }, svgIcon('replay'), t('speak.retry')),
+        h('button', { class: 'btn btn-ghost', onclick: () => { last = null; fallback = null; nav.innerHTML = ''; label.textContent = t('speak.tapToStart'); transcriptEl.innerHTML = ''; transcriptEl.append(h('span', { class: 'muted' }, t('speak.transcriptHere'))); } }, svgIcon('replay'), t('speak.retry')),
         h('button', { class: 'btn btn-speak', onclick: next }, idx < items.length - 1 ? t('speak.next') : t('speak.finish')));
     }
 
@@ -241,7 +247,7 @@ export function run(container, { items, onDone, ctx }) {
     }
 
     function next() {
-      const transcript = typed ? typedArea.value.trim() : (last ? last.transcript : '');
+      const transcript = typed ? typedArea.value.trim() : (last && last.transcript ? last.transcript : (fallback ? fallback.value.trim() : ''));
       const base = last || { seconds: 0, pauses: 0, confidence: null, audioUrl: null };
       answers.push({ part: it.part, q: it.q, transcript, seconds: base.seconds, pauses: base.pauses, confidence: base.confidence, audioUrl: base.audioUrl });
       if (idx < items.length - 1) { idx += 1; showItem(); window.scrollTo({ top: 0, behavior: 'smooth' }); }

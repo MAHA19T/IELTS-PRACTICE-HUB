@@ -4,6 +4,15 @@ import { getState, update } from './store.js';
 
 const dict = {
   es: {
+    'level.none': 'Termina una práctica para ver tu nivel.', 'level.overallBand': 'Banda general estimada', 'level.partialBand': 'Banda general estimada (parcial)',
+    'level.cefr': 'Nivel MCER {lvl}', 'level.cefrChip': 'Nivel MCER: {lvl}', 'level.progress': 'Avance hacia tu meta de {target}',
+    'level.gap': 'Te faltan {gap} bandas para llegar a {target}.', 'level.reached': '¡Ya estás en tu meta o arriba!',
+    'level.missing': 'Estimación con las secciones que tienes. Falta medir: {skills}.', 'level.missingShort': '(estimación parcial; falta {skills})',
+    'home.overallPartial': 'Banda estimada (parcial)', 'flow.partialLine': 'Banda estimada con las secciones que completaste. Haz las que faltan para tu banda completa.',
+    'speak.fallback': 'No se pudo transcribir tu voz. Escribe lo que dijiste para que esta respuesta cuente:',
+    'speak.sttDenied': 'El reconocimiento de voz está desactivado. En iPhone, activa Siri y Dictado en la configuración y vuelve a intentarlo.',
+    'speak.micError': 'No se pudo usar el micrófono. Cierra otras apps que lo estén usando e inténtalo de nuevo.',
+    'speak.sttLang': 'Tu navegador no reconoce este acento. Cambia el acento en Ajustes.',
     'nav.home': 'Inicio', 'nav.practice': 'Practicar', 'nav.progress': 'Progreso', 'nav.settings': 'Ajustes',
     'top.streak': 'Racha de días', 'top.lang': 'Cambiar idioma a inglés',
     'common.back': 'Atrás', 'common.next': 'Siguiente', 'common.cancel': 'Cancelar', 'common.done': 'Hecho', 'common.new': 'Nuevo',
@@ -145,6 +154,15 @@ const dict = {
     'badge.mock.n': 'Prueba de fuego', 'badge.mock.d': 'Termina un simulacro completo'
   },
   en: {
+    'level.none': 'Finish a practice to see your level.', 'level.overallBand': 'Estimated overall band', 'level.partialBand': 'Estimated overall band (partial)',
+    'level.cefr': 'CEFR level {lvl}', 'level.cefrChip': 'CEFR level: {lvl}', 'level.progress': 'Progress towards your {target} goal',
+    'level.gap': '{gap} bands to go to reach {target}.', 'level.reached': 'You are at or above your goal!',
+    'level.missing': 'Estimate from the sections you have. Still to measure: {skills}.', 'level.missingShort': '(partial estimate; missing {skills})',
+    'home.overallPartial': 'Estimated band (partial)', 'flow.partialLine': 'Band estimated from the sections you completed. Do the rest for your full band.',
+    'speak.fallback': 'Your voice could not be transcribed. Type what you said so this answer counts:',
+    'speak.sttDenied': 'Speech recognition is turned off. On iPhone, turn on Siri and Dictation in Settings and try again.',
+    'speak.micError': 'The microphone could not be used. Close other apps using it and try again.',
+    'speak.sttLang': 'Your browser does not recognise this accent. Change the accent in Settings.',
     'nav.home': 'Home', 'nav.practice': 'Practice', 'nav.progress': 'Progress', 'nav.settings': 'Settings',
     'top.streak': 'Day streak', 'top.lang': 'Switch language to Spanish',
     'common.back': 'Back', 'common.next': 'Next', 'common.cancel': 'Cancel', 'common.done': 'Done', 'common.new': 'New',

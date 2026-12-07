@@ -113,8 +113,11 @@ const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 export const sttSupported = () => !!SR;
 export const recordSupported = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
 
+export const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
 /**
- * Start a speaking capture.
+ * Start a speaking capture. Call it straight from a tap: speech recognition is
+ * started before anything else, because Safari only allows it inside the gesture.
  * opts: { lang, onText(finalText, interimText), onLevel(0..1), onError(code) }
  * Returns a promise of a session with stop() -> Promise<{ transcript, seconds, pauses, confidence, audioUrl }>.
  */
@@ -125,11 +128,48 @@ export async function startCapture({ lang = 'en-GB', onText, onLevel, onError } 
   const confidences = [];
   let recognition = null;
   let stopped = false;
+  let restarts = 0;
+  // Pause detection from recognition timing (used when no audio analyser is available).
+  let lastResultAt = null; let srPauses = 0;
 
-  // 1) Microphone stream for recording + silence detection (optional).
+  // 1) Live transcription first, synchronously inside the user's tap.
+  if (SR) {
+    recognition = new SR();
+    recognition.lang = lang;
+    recognition.continuous = true;
+    recognition.interimResults = true;
+    recognition.maxAlternatives = 1;
+    recognition.onresult = (e) => {
+      const now = Date.now();
+      if (lastResultAt && now - lastResultAt > 2500) srPauses += 1;
+      lastResultAt = now;
+      interim = '';
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const r = e.results[i];
+        if (r.isFinal) {
+          finalText += (finalText ? ' ' : '') + r[0].transcript.trim();
+          if (typeof r[0].confidence === 'number') confidences.push(r[0].confidence);
+        } else interim += r[0].transcript;
+      }
+      onText && onText(finalText, interim);
+    };
+    recognition.onerror = (e) => {
+      if (e.error === 'no-speech' || e.error === 'aborted') return;
+      const map = { 'not-allowed': 'mic-denied', 'service-not-allowed': 'stt-denied', 'audio-capture': 'mic-error', network: 'stt-network', 'language-not-supported': 'stt-lang' };
+      onError && onError(map[e.error] || `stt-${e.error}`);
+    };
+    recognition.onend = () => {
+      // Recognition stops after silence: restart while the learner is still recording.
+      if (!stopped && restarts < 30) { restarts += 1; try { recognition.start(); } catch (err) { /* already running */ } }
+    };
+    try { recognition.start(); } catch (e) { onError && onError('stt-start'); }
+  }
+
+  // 2) Recording + silence detection. Skipped on iPhone/iPad when transcription runs,
+  //    because iOS gives the microphone to only one of them.
   let stream = null; let recorder = null; const chunks = []; let audioCtx = null; let raf = null;
-  let pauses = 0; let silentSince = null; let spoke = false; let countedThisSilence = false;
-  if (recordSupported()) {
+  let pauses = 0; let silentSince = null; let spoke = false; let countedThisSilence = false; let analysed = false;
+  if (recordSupported() && !(SR && isIOS())) {
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
       try {
@@ -140,6 +180,7 @@ export async function startCapture({ lang = 'en-GB', onText, onLevel, onError } 
       const AC = window.AudioContext || window.webkitAudioContext;
       if (AC) {
         audioCtx = new AC();
+        analysed = true;
         const src = audioCtx.createMediaStreamSource(stream);
         const an = audioCtx.createAnalyser();
         an.fftSize = 1024;
@@ -162,38 +203,9 @@ export async function startCapture({ lang = 'en-GB', onText, onLevel, onError } 
         loop();
       }
     } catch (e) {
-      onError && onError(e && e.name === 'NotAllowedError' ? 'mic-denied' : 'mic-error');
+      if (!SR) onError && onError(e && e.name === 'NotAllowedError' ? 'mic-denied' : 'mic-error');
       stream = null;
     }
-  }
-
-  // 2) Live transcription.
-  if (SR) {
-    recognition = new SR();
-    recognition.lang = lang;
-    recognition.continuous = true;
-    recognition.interimResults = true;
-    recognition.maxAlternatives = 1;
-    recognition.onresult = (e) => {
-      interim = '';
-      for (let i = e.resultIndex; i < e.results.length; i++) {
-        const r = e.results[i];
-        if (r.isFinal) {
-          finalText += (finalText ? ' ' : '') + r[0].transcript.trim();
-          if (typeof r[0].confidence === 'number') confidences.push(r[0].confidence);
-        } else interim += r[0].transcript;
-      }
-      onText && onText(finalText, interim);
-    };
-    recognition.onerror = (e) => {
-      if (e.error === 'no-speech' || e.error === 'aborted') return;
-      onError && onError(e.error === 'not-allowed' ? 'mic-denied' : `stt-${e.error}`);
-    };
-    recognition.onend = () => {
-      // Chrome/Safari stop after silence: restart while the user is still recording.
-      if (!stopped) { try { recognition.start(); } catch (e) { /* already started */ } }
-    };
-    try { recognition.start(); } catch (e) { onError && onError('stt-start'); }
   }
 
   return {
@@ -207,7 +219,7 @@ export async function startCapture({ lang = 'en-GB', onText, onLevel, onError } 
           const audioUrl = chunks.length ? URL.createObjectURL(new Blob(chunks, { type: (recorder && recorder.mimeType) || 'audio/webm' })) : null;
           const transcript = (finalText + (interim ? ' ' + interim : '')).trim();
           const conf = confidences.length ? confidences.reduce((a, b) => a + b, 0) / confidences.length : null;
-          resolve({ transcript, seconds: (Date.now() - t0) / 1000, pauses, confidence: conf, audioUrl });
+          resolve({ transcript, seconds: (Date.now() - t0) / 1000, pauses: analysed ? pauses : srPauses, confidence: conf, audioUrl });
         };
         if (recognition) { try { recognition.stop(); } catch (e) { /* noop */ } }
         // Give the recogniser a moment to deliver its last final result.

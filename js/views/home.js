@@ -1,6 +1,6 @@
 import { h, svgIcon, fmtBand, SKILL_COLOR } from '../ui.js';
 import { t } from '../i18n.js';
-import { getState, recentBands, overallBand, streak, level, todayKey, SKILLS } from '../store.js';
+import { getState, recentBands, estimateOverall, cefr, goalProgress, streak, level, todayKey, SKILLS } from '../store.js';
 import { todayPlan } from '../plan.js';
 
 const NAME = { listening: 'Listening', reading: 'Reading', writing: 'Writing', speaking: 'Speaking' };
@@ -28,7 +28,8 @@ export function track(bands, target) {
 export async function render() {
   const st = getState();
   const bands = recentBands();
-  const overall = overallBand(bands);
+  const est = estimateOverall(bands);
+  const prog = est ? goalProgress(est.band, st.profile.targetOverall) : null;
   const s = streak();
   const lv = level();
   const today = st.days[todayKey()] || { minutes: 0 };
@@ -54,9 +55,15 @@ export async function render() {
       h('p', { class: 'hero-sub' }, countdown || t('home.setDate'), deadline ? ` ${deadline}` : ''),
       track(bands, st.profile.targetOverall),
       h('div', { class: 'hero-foot' },
-        h('div', { class: 'hero-stat' }, h('div', { class: 'overall-big' }, overall === null ? '–' : fmtBand(overall)), h('div', { class: 'overall-label' }, t('home.overall'))),
+        h('div', { class: 'hero-stat' }, h('div', { class: 'overall-big' }, est ? fmtBand(est.band) : '–'),
+          h('div', { class: 'overall-label' }, est ? `${est.partial ? t('home.overallPartial') : t('home.overall')} · ${cefr(est.band)}` : t('home.overall'))),
         h('div', { class: 'hero-stat' }, h('div', { class: 'hs-v' }, s), h('div', { class: 'overall-label' }, t('home.streakDays'))),
-        h('div', { class: 'hero-stat' }, h('div', { class: 'hs-v' }, `${Math.round(today.minutes)}`, h('small', {}, `/${st.profile.dailyMinutes}`)), h('div', { class: 'overall-label' }, t('home.minToday'))))),
+        h('div', { class: 'hero-stat' }, h('div', { class: 'hs-v' }, `${Math.round(today.minutes)}`, h('small', {}, `/${st.profile.dailyMinutes}`)), h('div', { class: 'overall-label' }, t('home.minToday')))),
+      prog ? h('div', { class: 'hero-goal' },
+        h('div', { class: 'level-row' }, h('span', {}, t('level.progress', { target: fmtBand(st.profile.targetOverall) })), h('strong', {}, `${prog.pct}%`)),
+        h('div', { class: 'goal-bar', role: 'progressbar', 'aria-valuenow': prog.pct, 'aria-valuemin': 0, 'aria-valuemax': 100 }, h('div', { style: { width: `${prog.pct}%` } })),
+        h('div', { class: 'overall-label' }, prog.gap > 0 ? t('level.gap', { gap: fmtBand(prog.gap), target: fmtBand(st.profile.targetOverall) }) : t('level.reached'),
+          est.partial ? ` ${t('level.missingShort', { skills: est.missing.map((k) => NAME[k]).join(', ') })}` : '')) : null),
 
     !st.diagnosticDone ? h('div', { class: 'panel', style: { marginTop: '16px', borderColor: '#B9EEDD', background: 'var(--good-bg)' } },
       h('h2', {}, t('home.diagTitle')), h('p', { class: 'muted' }, t('home.diagBody')),

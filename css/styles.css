@@ -594,3 +594,20 @@ main {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 .grid > .panel, .grid > .panel + .panel { margin-top: 0; }
+
+/* ---------- Level summary ---------- */
+.level-card { background: var(--surface); border: 2px solid var(--line); border-radius: var(--r-lg); padding: 16px; }
+.level-card.dark { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .14); color: #fff; }
+.level-top { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
+.level-band { font-family: var(--font-display); font-weight: 800; font-size: 3rem; line-height: 1; }
+.level-cefr { font-family: var(--font-display); font-weight: 800; font-size: 2rem; line-height: 1.1; color: var(--speak); }
+.level-card.dark .level-cefr { color: #B9A6FF; }
+.level-label { font-size: .85rem; color: var(--ink-2); line-height: 1.3; margin-top: 2px; }
+.level-card.dark .level-label { color: #C9C5F0; }
+.level-prog { margin-top: 14px; }
+.level-row { display: flex; justify-content: space-between; gap: 10px; font-size: .92rem; }
+.level-card .goal-bar { margin: 6px 0 2px; }
+.level-card.dark .goal-bar { background: rgba(255, 255, 255, .12); }
+
+.hero-goal { margin-top: 14px; color: #E7E5FF; font-size: .92rem; }
+.hero-goal .goal-bar { background: rgba(255, 255, 255, .12); margin: 6px 0 4px; }

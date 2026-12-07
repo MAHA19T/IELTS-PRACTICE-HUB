@@ -1,13 +1,14 @@
 // End-of-activity celebration: score, XP gained, new badges.
 import { h, confetti, fmtBand } from '../ui.js';
 import { t } from '../i18n.js';
-import { BADGES } from '../store.js';
+import { BADGES, cefr } from '../store.js';
 
 export function celebration({ title, band, line, result, actions = [] }) {
   const badges = (result && result.newBadges) || [];
   const el = h('div', { class: 'celebrate' },
     h('h2', { style: { color: '#fff' } }, title),
     typeof band === 'number' ? h('div', { class: 'overall-big', style: { margin: '6px 0' } }, fmtBand(band)) : null,
+    typeof band === 'number' ? h('div', { class: 'stat-pill', style: { margin: '0 auto 8px', display: 'inline-flex' } }, t('level.cefrChip', { lvl: cefr(band) })) : null,
     line ? h('p', { style: { color: '#D9D6F7', margin: '0 auto 6px', maxWidth: '46ch' } }, line) : null,
     result && result.xpGained ? h('div', { class: 'xp' }, `+${result.xpGained} XP`) : null,
     result && result.goalReached ? h('p', { style: { color: '#7FF0CF', fontWeight: 800, marginTop: '10px' } }, t('finish.goal')) : null,
