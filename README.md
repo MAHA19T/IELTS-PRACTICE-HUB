@@ -3,7 +3,7 @@
 **Practica gratis el IELTS Academic hasta lograr tu banda.** Listening, Reading, Writing y Speaking (con respuesta por voz), un plan diario y tu progreso en una sola pista.
 **Free IELTS Academic practice until you reach your band.** Listening, Reading, Writing and Speaking (with voice answers), a daily plan and your progress on one track.
 
-🌐 **App:** https://maha19t.github.io/ielts-practice-hub/
+🌐 **App:** https://maha19t.github.io/IELTS-PRACTICE-HUB/
 📱 Funciona en teléfono, tableta y computadora. Se puede instalar como app desde el navegador ("Agregar a pantalla de inicio").
 
 ---
