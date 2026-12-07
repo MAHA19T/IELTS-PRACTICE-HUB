@@ -1,0 +1,250 @@
+{
+  "tests": [
+    {
+      "id": "L1",
+      "title": "Listening Test 1",
+      "parts": [
+        {
+          "id": "L1-P1",
+          "part": 1,
+          "title": "Joining a coworking space",
+          "context": "A woman phones a coworking space to ask about membership.",
+          "speakers": {
+            "T": { "name": "Tom", "gender": "m", "accent": "en-GB" },
+            "E": { "name": "Elena", "gender": "f", "accent": "en-GB" }
+          },
+          "script": [
+            { "s": "T", "t": "Good morning, Harbourside Coworking, Tom speaking. How can I help you?" },
+            { "s": "E", "t": "Hi, Tom. I'm calling about membership. I've just started working from home full-time and, honestly, my flat is too noisy, so I'm looking for somewhere quieter to work." },
+            { "s": "T", "t": "You've come to the right place. I'll just take a few details and then talk you through the options. Can I have your name, please?" },
+            { "s": "E", "t": "Sure. It's Elena Ruiz. That's R, U, I, Z." },
+            { "s": "T", "t": "Thank you, Elena. And what kind of work do you do? We like to know a bit about our members so we can introduce people with similar interests." },
+            { "s": "E", "t": "I'm a designer. I used to build websites, but these days I mainly design packaging for food companies. Boxes, labels, that kind of thing." },
+            { "s": "T", "t": "Packaging, great. We have a couple of illustrators here, so you'd fit right in. When would you like to start?" },
+            { "s": "E", "t": "Well, I was hoping to start on the seventh of January, but I'm away that week, so let's say Monday the fourteenth." },
+            { "s": "T", "t": "The fourteenth of January. No problem. Now, about the type of membership. Most new members start with a hot desk. That means you can sit anywhere in the open area, but you don't have a permanent place." },
+            { "s": "E", "t": "Right. I did think about that, but I have quite a lot of equipment, a large monitor and some printed samples, so I'd rather not carry everything in every day." },
+            { "s": "T", "t": "In that case, I'd recommend a fixed desk. It's your own desk in a quieter zone, and you can leave things there overnight." },
+            { "s": "E", "t": "Yes, a fixed desk sounds much better. How much is that?" },
+            { "s": "T", "t": "A hot desk is one hundred and eighty pounds a month, and a fixed desk is normally two hundred and ninety. But if you sign up for six months or more, it comes down to two hundred and sixty." },
+            { "s": "E", "t": "I'll do six months, then. So two hundred and sixty." },
+            { "s": "T", "t": "Perfect. We also offer a few extras. There's a small cabinet under every fixed desk, but members with bigger items often rent a locker in the corridor as well. It's fifteen pounds a month." },
+            { "s": "E", "t": "Actually, a locker would be useful for my camera and lighting kit. I'll take one." },
+            { "s": "T", "t": "Great. And how will you be getting here? Parking in the area is very limited, I'm afraid." },
+            { "s": "E", "t": "I don't drive, actually. I'll mostly cycle. Is there somewhere safe to leave a bike?" },
+            { "s": "T", "t": "There's a rack at the front of the building, but most members prefer the basement. It's covered, and you need your member card to get in." },
+            { "s": "E", "t": "The basement, then. That sounds safer." },
+            { "s": "T", "t": "Let me give you a booking reference so you can complete your registration online. It's H, C, R, four, seven, two." },
+            { "s": "E", "t": "H, C, R, four, seven, two. Got it." },
+            { "s": "T", "t": "Now, the meeting rooms. Members get four free hours a month. A lot of people use them for team training or job interviews." },
+            { "s": "E", "t": "I won't be hiring anyone soon! But I do sometimes need to show my designs to clients face to face, so that would be really helpful." },
+            { "s": "T", "t": "Of course. And there's a café on the ground floor. It's open until six, and until seven on Fridays, and members get ten per cent off everything." },
+            { "s": "E", "t": "Lovely. Does it do proper lunches?" },
+            { "s": "T", "t": "Hot soups and sandwiches, yes. Finally, payment. We accept credit cards, but there's a small fee, so most members set up a monthly bank transfer." },
+            { "s": "E", "t": "I'd rather avoid the fee, so I'll pay by bank transfer." },
+            { "s": "T", "t": "Lovely. I'll email you the details right now." }
+          ],
+          "groups": [
+            {
+              "title": "Questions 1–7",
+              "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+              "box": "HARBOURSIDE COWORKING – NEW MEMBER FORM\nName: Elena Ruiz (example)",
+              "questions": [
+                { "n": 1, "type": "gap", "prompt": "Occupation: designs ______ for food companies", "answer": ["packaging"] },
+                { "n": 2, "type": "gap", "prompt": "Start date: ______ January", "answer": ["14", "14th", "fourteenth"] },
+                { "n": 3, "type": "gap", "prompt": "Membership type: ______ desk", "answer": ["fixed"] },
+                { "n": 4, "type": "gap", "prompt": "Monthly cost: £ ______", "answer": ["260", "two hundred and sixty"] },
+                { "n": 5, "type": "gap", "prompt": "Extra: rents a ______ for camera equipment", "answer": ["locker"] },
+                { "n": 6, "type": "gap", "prompt": "Bike will be left in the ______", "answer": ["basement"] },
+                { "n": 7, "type": "gap", "prompt": "Booking reference: ______", "answer": ["HCR472", "HCR 472"] }
+              ]
+            },
+            {
+              "title": "Questions 8–10",
+              "instructions": "Choose the correct letter, A, B or C.",
+              "questions": [
+                { "n": 8, "type": "mcq", "prompt": "What does Elena want to use the meeting rooms for?", "options": ["A  client presentations", "B  team training", "C  job interviews"], "answer": "A" },
+                { "n": 9, "type": "mcq", "prompt": "What does Tom say about the café?", "options": ["A  It closes early on Fridays.", "B  It offers members a discount.", "C  It only serves cold food."], "answer": "B" },
+                { "n": 10, "type": "mcq", "prompt": "How will Elena pay?", "options": ["A  by bank transfer", "B  by credit card", "C  in cash at reception"], "answer": "A" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L1-P2",
+          "part": 2,
+          "title": "A museum volunteer briefing",
+          "context": "The coordinator of a science museum speaks to new volunteers.",
+          "speakers": {
+            "G": { "name": "Grace", "gender": "f", "accent": "en-AU" }
+          },
+          "script": [
+            { "s": "G", "t": "Good afternoon, everyone, and welcome to your first volunteer briefing at the Riverside Science Museum. My name's Grace, and I coordinate the volunteer team. As you know, the museum has just reopened after an eighteen-month renovation, and we're relying on you to help visitors find their way around." },
+            { "s": "G", "t": "Let me start with a bit of background. The building was originally a grain warehouse, built in 1889, and it became a museum in the 1970s. The main reason for the renovation wasn't the exhibitions, which were always popular, and it wasn't a lack of space either. It was the building itself. The roof was leaking and the heating system was extremely inefficient. So our first priority was making the building more energy-efficient. We now have solar panels on the roof, and our energy bills have fallen by around forty per cent." },
+            { "s": "G", "t": "Now, visitor numbers. Before we closed, we had around one hundred and fifty thousand visitors a year. Our target for this year is two hundred thousand, and judging by the first month, we may well exceed that. Interestingly, the biggest increase hasn't been in school groups, as we expected, but in families with young children, which is why we've expanded the children's area." },
+            { "s": "G", "t": "As volunteers, your main role will be to welcome visitors and answer their questions. You won't be expected to give guided tours. Our education staff do that. And tickets are handled by the front desk team. But we do ask you to help with the hands-on demonstrations at weekends." },
+            { "s": "G", "t": "Shifts are four hours long, and we ask for a minimum of two shifts a month. Please let us know your availability at least two weeks in advance. We know plans change, so if you can't make a shift, just send a message to the team phone. You don't need to find a replacement yourself, and there's no need to contact the director." },
+            { "s": "G", "t": "All volunteers receive a free annual pass for themselves and one guest, as well as a discount in the café. Unfortunately we can't offer parking, but we will cover your travel costs on the days you volunteer, so just keep your tickets or receipts." },
+            { "s": "G", "t": "Right, let's look at the floor plan. In the basement you'll find the cloakroom and our new planetarium, which seats eighty people. Shows run every hour. The volunteer room, where you can leave your things and take your breaks, is in the basement too, just behind the cloakroom." },
+            { "s": "G", "t": "The ground floor is where you came in. There's the main hall with the steam engine, and the gift shop is just to the left of the entrance. For the first few weeks after reopening we had the shop on the first floor, so some old signs may still say that. Please ignore them." },
+            { "s": "G", "t": "On the first floor we have the climate gallery, which is completely new and has had excellent feedback. And finally, the children's lab used to be on the ground floor, but it has now moved up to the second floor, where there's more space and lots of natural light." }
+          ],
+          "groups": [
+            {
+              "title": "Questions 11–15",
+              "instructions": "Choose the correct letter, A, B or C.",
+              "questions": [
+                { "n": 11, "type": "mcq", "prompt": "What was the main reason for the renovation?", "options": ["A  unpopular exhibitions", "B  problems with the building", "C  a lack of space"], "answer": "B" },
+                { "n": 12, "type": "mcq", "prompt": "Which group of visitors has increased the most?", "options": ["A  school groups", "B  families with young children", "C  international tourists"], "answer": "B" },
+                { "n": 13, "type": "mcq", "prompt": "Volunteers will be asked to", "options": ["A  lead guided tours.", "B  help with weekend demonstrations.", "C  sell tickets at the entrance."], "answer": "B" },
+                { "n": 14, "type": "mcq", "prompt": "What should volunteers do if they cannot attend a shift?", "options": ["A  find another volunteer", "B  send a message to the team phone", "C  contact the director"], "answer": "B" },
+                { "n": 15, "type": "mcq", "prompt": "Which benefit do volunteers receive?", "options": ["A  free parking", "B  payment of travel costs", "C  free passes for their whole family"], "answer": "B" }
+              ]
+            },
+            {
+              "title": "Questions 16–20",
+              "instructions": "Where in the museum is each of the following? Choose the correct letter, A–D. You may use any letter more than once.",
+              "box": "A  Basement\nB  Ground floor\nC  First floor\nD  Second floor",
+              "options": ["A", "B", "C", "D"],
+              "questions": [
+                { "n": 16, "type": "match", "prompt": "Planetarium", "answer": "A" },
+                { "n": 17, "type": "match", "prompt": "Gift shop", "answer": "B" },
+                { "n": 18, "type": "match", "prompt": "Climate gallery", "answer": "C" },
+                { "n": 19, "type": "match", "prompt": "Children's lab", "answer": "D" },
+                { "n": 20, "type": "match", "prompt": "Volunteer room", "answer": "A" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L1-P3",
+          "part": 3,
+          "title": "A student research project on food waste",
+          "context": "Two students, Maya and Daniel, discuss their project with their tutor, Dr Clarke.",
+          "speakers": {
+            "C": { "name": "Dr Clarke", "gender": "m", "accent": "en-GB" },
+            "M": { "name": "Maya", "gender": "f", "accent": "en-GB" },
+            "D": { "name": "Daniel", "gender": "m", "accent": "en-US" }
+          },
+          "script": [
+            { "s": "C", "t": "Come in, both of you. So, how's the food waste project going?" },
+            { "s": "M", "t": "Pretty well, I think. We've finished collecting data from the main cafeteria, although it took longer than we'd planned." },
+            { "s": "C", "t": "Why was that?" },
+            { "s": "D", "t": "Mainly because the kitchen staff were so busy. The scales worked fine, and the cafeteria was as busy as ever, but we could only get into the kitchen on three days a week, so we had to extend the collection period to four weeks." },
+            { "s": "C", "t": "That's not unusual. And what did you find?" },
+            { "s": "M", "t": "The biggest category by weight was what we called plate waste. That's food students take and then leave. It was about fifty-five per cent. Preparation waste, like peelings and trimmings, was only about twenty per cent." },
+            { "s": "D", "t": "Which surprised us, because we'd assumed the kitchen would be the main problem." },
+            { "s": "C", "t": "Did you look at which foods were wasted most?" },
+            { "s": "M", "t": "Yes. Rice and pasta dishes topped the list. Students said they liked the taste, but the portions are just enormous. Salads were wasted much less than we expected." },
+            { "s": "C", "t": "And the survey?" },
+            { "s": "D", "t": "We got three hundred and twelve responses. The most common reason students gave for leaving food was that they were in a hurry. Lots of them only have twenty minutes between lectures." },
+            { "s": "M", "t": "Taste came second, and price wasn't really mentioned at all." },
+            { "s": "C", "t": "Interesting. So what are you going to recommend?" },
+            { "s": "M", "t": "We've been discussing a few options. One is offering two portion sizes, with the smaller one slightly cheaper." },
+            { "s": "D", "t": "The cafeteria manager liked that idea because it doesn't need any new equipment." },
+            { "s": "C", "t": "Have you thought about removing trays? Some universities found that students take less food when they have to carry plates by hand." },
+            { "s": "D", "t": "We read about that, and the research looks convincing, but our cafeteria got rid of trays two years ago, so it isn't an option here." },
+            { "s": "C", "t": "OK. Now, for your report, let's think about the structure. Remember, the methodology section needs to be detailed enough that someone else could repeat your study." },
+            { "s": "M", "t": "So we should explain exactly how we weighed everything." },
+            { "s": "C", "t": "Exactly. And include photographs of the bins and the categories you used. In the results section, use charts rather than long tables. They're much easier to read." },
+            { "s": "D", "t": "What about limitations?" },
+            { "s": "C", "t": "You must mention them. The main one, I'd say, is that you only studied one cafeteria, so you can't be sure the results apply to the whole university." },
+            { "s": "M", "t": "Should we include the survey questions?" },
+            { "s": "C", "t": "Yes, put the full questionnaire in an appendix. And the deadline is the twenty-eighth, so aim to send me a draft a week before." }
+          ],
+          "groups": [
+            {
+              "title": "Questions 21–25",
+              "instructions": "Choose the correct letter, A, B or C.",
+              "questions": [
+                { "n": 21, "type": "mcq", "prompt": "Why did data collection take longer than planned?", "options": ["A  The scales were unreliable.", "B  Access to the kitchen was limited.", "C  Fewer students used the cafeteria."], "answer": "B" },
+                { "n": 22, "type": "mcq", "prompt": "What surprised the students about their results?", "options": ["A  Most waste came from students' plates rather than the kitchen.", "B  The amount of waste hardly changed from day to day.", "C  Vegetables made up most of the waste."], "answer": "A" },
+                { "n": 23, "type": "mcq", "prompt": "According to Maya, rice and pasta dishes were often wasted because", "options": ["A  they were served cold.", "B  the portions were too large.", "C  students disliked the flavour."], "answer": "B" },
+                { "n": 24, "type": "mcq", "prompt": "What was the most common reason students gave for leaving food?", "options": ["A  lack of time", "B  poor taste", "C  high prices"], "answer": "A" },
+                { "n": 25, "type": "mcq", "prompt": "Why won't the students recommend removing trays?", "options": ["A  The manager is against the idea.", "B  The cafeteria has already done it.", "C  Research shows it does not work."], "answer": "B" }
+              ]
+            },
+            {
+              "title": "Questions 26–30",
+              "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+              "box": "Report: tutor's advice",
+              "questions": [
+                { "n": 26, "type": "gap", "prompt": "Methodology: detailed enough for the study to be ______ by others", "answer": ["repeated", "replicated"] },
+                { "n": 27, "type": "gap", "prompt": "Include ______ of the bins and categories", "answer": ["photographs", "photos", "pictures"] },
+                { "n": 28, "type": "gap", "prompt": "Results: use ______ instead of long tables", "answer": ["charts"] },
+                { "n": 29, "type": "gap", "prompt": "Main limitation: data from only one ______", "answer": ["cafeteria"] },
+                { "n": 30, "type": "gap", "prompt": "Put the full questionnaire in an ______", "answer": ["appendix"] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L1-P4",
+          "part": 4,
+          "title": "The shipping container",
+          "context": "A lecturer gives a talk about the history of the shipping container.",
+          "speakers": {
+            "L": { "name": "Lecturer", "gender": "m", "accent": "en-GB" }
+          },
+          "script": [
+            { "s": "L", "t": "Today I want to look at an invention that most of us never think about, but which has shaped the modern economy more than almost any other: the shipping container." },
+            { "s": "L", "t": "To understand its impact, we need to imagine how goods were moved before it existed. Until the 1950s, cargo was loaded onto ships by hand. Large teams of dock workers carried sacks, barrels and boxes one at a time. This was slow and expensive. In fact, a typical cargo ship could spend as much time in port, being loaded and unloaded, as it spent at sea. And because goods were handled so many times, they were frequently damaged, or simply stolen along the way." },
+            { "s": "L", "t": "The man usually credited with changing this is Malcom McLean, an American who ran a trucking company. McLean was frustrated by the hours his drivers spent waiting at the docks. His idea was simple: instead of unloading the goods from a truck and loading them piece by piece onto a ship, why not lift the entire box? In 1956, a converted ship carried fifty-eight of his containers from New Jersey to Texas. The key insight was that the same sealed box could travel by ship, by train and by truck without ever being opened." },
+            { "s": "L", "t": "However, the early years were not smooth. Different companies built containers of different sizes, and they would not fit on each other's ships or cranes. It wasn't until the 1960s that international standards were agreed, fixing the dimensions of the containers and the corner fittings used to lift them. Even today, the capacity of ships is measured in TEU, which stands for twenty-foot equivalent unit." },
+            { "s": "L", "t": "The effects were dramatic. The cost of loading cargo fell to a small fraction of what it had been. But ports themselves had to change. Container terminals need huge areas to store boxes and to move them around, so ports moved away from crowded city centres to places where there was more space. Cities like London and New York lost their traditional docks, and many dock workers lost their jobs, which caused considerable social upheaval." },
+            { "s": "L", "t": "At the same time, cheap and reliable transport made it possible for manufacturers to produce goods far from where they were sold. Factories could move to countries where wages were lower, and the global supply chains we know today began to take shape." },
+            { "s": "L", "t": "Finally, a word about current challenges. Container ships keep getting bigger, and the largest can now carry more than twenty thousand containers. These giant vessels need deeper harbours, which means expensive dredging, and only a limited number of ports can handle them. There is also the problem of containers lost at sea during storms. The numbers vary from year to year, but lost containers and their contents, including plastics and chemicals, are a growing concern for the environment." }
+          ],
+          "groups": [
+            {
+              "title": "Questions 31–40",
+              "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+              "box": "THE SHIPPING CONTAINER",
+              "questions": [
+                { "n": 31, "type": "gap", "prompt": "Before containers: ships could spend as long in ______ as at sea", "answer": ["port"] },
+                { "n": 32, "type": "gap", "prompt": "Goods were often damaged or ______", "answer": ["stolen"] },
+                { "n": 33, "type": "gap", "prompt": "Malcom McLean owned a ______ company", "answer": ["trucking", "truck", "transport"] },
+                { "n": 34, "type": "gap", "prompt": "The same box could travel by ship, train and ______", "answer": ["truck", "lorry", "road"] },
+                { "n": 35, "type": "gap", "prompt": "1960s: international ______ fixed container sizes", "answer": ["standards"] },
+                { "n": 36, "type": "gap", "prompt": "Ports left city centres because they needed more ______", "answer": ["space", "land"] },
+                { "n": 37, "type": "gap", "prompt": "Many dock workers lost their ______", "answer": ["jobs", "job", "work"] },
+                { "n": 38, "type": "gap", "prompt": "Factories moved to countries with lower ______", "answer": ["wages", "salaries"] },
+                { "n": 39, "type": "gap", "prompt": "Giant ships need deeper ______", "answer": ["harbours", "harbors"] },
+                { "n": 40, "type": "gap", "prompt": "Lost containers are a growing concern for the ______", "answer": ["environment"] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostic": {
+    "id": "LD",
+    "part": 1,
+    "title": "Library announcement",
+    "context": "You will hear an announcement at a library.",
+    "speakers": { "A": { "name": "Librarian", "gender": "f", "accent": "en-GB" } },
+    "script": [
+      { "s": "A", "t": "Good morning, and welcome to Westbrook Library. Here are a few announcements about changes this month." },
+      { "s": "A", "t": "From Monday, the library will open at eight a.m. instead of nine on weekdays, and it will close at ten p.m." },
+      { "s": "A", "t": "The quiet study area has moved from the first floor to the third floor, so please follow the green signs." },
+      { "s": "A", "t": "If you would like to book a group study room, you can now do this online. Rooms can be booked for up to three hours at a time." },
+      { "s": "A", "t": "The café on the ground floor is closed for repairs until the twentieth, but you're welcome to use the vending machines next to the main entrance." },
+      { "s": "A", "t": "Finally, we're running free workshops on academic writing every Thursday afternoon. Places are limited to fifteen people, so please register at the information desk." }
+    ],
+    "groups": [
+      {
+        "title": "Questions 1–5",
+        "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+        "box": "WESTBROOK LIBRARY – CHANGES",
+        "questions": [
+          { "n": 1, "type": "gap", "prompt": "New weekday opening time: ______ a.m.", "answer": ["8", "eight"] },
+          { "n": 2, "type": "gap", "prompt": "Quiet study area: now on the ______ floor", "answer": ["third", "3rd", "3"] },
+          { "n": 3, "type": "gap", "prompt": "Group rooms: maximum booking of ______ hours", "answer": ["3", "three"] },
+          { "n": 4, "type": "gap", "prompt": "Café reopens on the ______", "answer": ["20th", "20", "twentieth"] },
+          { "n": 5, "type": "gap", "prompt": "Writing workshops: every ______ afternoon", "answer": ["Thursday"] }
+        ]
+      }
+    ]
+  }
+}

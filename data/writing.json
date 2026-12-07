@@ -1,0 +1,92 @@
+{
+  "task1": [
+    {
+      "id": "W1-1",
+      "title": "Online learning by age group",
+      "prompt": "The chart below shows the average number of hours per week that adults in one country spent on online learning, by age group, in 2016 and 2026.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "chart": {
+        "type": "bar",
+        "title": "Average weekly hours of online learning, by age",
+        "unit": "Hours per week",
+        "categories": ["18–24", "25–34", "35–44", "45–54", "55+"],
+        "series": [
+          { "name": "2016", "values": [3.1, 2.4, 1.6, 0.9, 0.4] },
+          { "name": "2026", "values": [4.2, 4.8, 3.5, 2.6, 1.8] }
+        ]
+      }
+    },
+    {
+      "id": "W1-2",
+      "title": "Electricity sources 2000–2025",
+      "prompt": "The graph below shows the amount of electricity generated from three sources in Country X between 2000 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "chart": {
+        "type": "line",
+        "title": "Electricity generation by source, Country X",
+        "unit": "Terawatt hours (TWh)",
+        "x": ["2000", "2005", "2010", "2015", "2020", "2025"],
+        "series": [
+          { "name": "Coal", "values": [120, 128, 110, 85, 52, 30] },
+          { "name": "Wind", "values": [5, 12, 28, 46, 70, 88] },
+          { "name": "Solar", "values": [0, 1, 4, 15, 38, 64] }
+        ]
+      },
+      "model": "W1-2"
+    },
+    {
+      "id": "W1-3",
+      "title": "Household spending 1995 vs 2025",
+      "prompt": "The pie charts below compare the proportion of household spending on five categories in a European country in 1995 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "chart": {
+        "type": "pie",
+        "title": "Share of household spending",
+        "pies": [
+          { "title": "1995", "slices": [{ "label": "Housing", "value": 24 }, { "label": "Food", "value": 28 }, { "label": "Transport", "value": 16 }, { "label": "Leisure", "value": 12 }, { "label": "Other", "value": 20 }] },
+          { "title": "2025", "slices": [{ "label": "Housing", "value": 35 }, { "label": "Food", "value": 17 }, { "label": "Transport", "value": 14 }, { "label": "Leisure", "value": 19 }, { "label": "Other", "value": 15 }] }
+        ]
+      }
+    },
+    {
+      "id": "W1-4",
+      "title": "Coffee consumption and price",
+      "prompt": "The table below shows coffee consumption per person and the average price of a cup of coffee in five countries in 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "chart": {
+        "type": "table",
+        "title": "Coffee consumption and average price per cup, 2025 (illustrative data)",
+        "columns": ["Country", "Consumption (kg per person per year)", "Average price per cup (US$)"],
+        "rows": [["Finland", "11.6", "4.10"], ["Canada", "6.4", "3.40"], ["Brazil", "6.1", "1.20"], ["Japan", "3.6", "3.90"], ["Mexico", "1.6", "1.60"]]
+      }
+    }
+  ],
+  "task2": [
+    { "id": "W2-1", "kind": "Discuss both views", "prompt": "Some people believe that university education should be free for all students, while others think that students should pay for their own studies.\n\nDiscuss both these views and give your own opinion." },
+    { "id": "W2-2", "kind": "Agree / disagree", "prompt": "Working from home is better for both employees and employers.\n\nTo what extent do you agree or disagree?", "model": "W2-2" },
+    { "id": "W2-3", "kind": "Advantages / disadvantages", "prompt": "More and more businesses are using artificial intelligence to carry out tasks that were previously done by people.\n\nDo the advantages of this development outweigh the disadvantages?" },
+    { "id": "W2-4", "kind": "Problem / solution", "prompt": "In many cities, the cost of housing has risen much faster than people's incomes.\n\nWhat problems does this cause, and what measures could be taken to solve them?" },
+    { "id": "W2-5", "kind": "Two-part question", "prompt": "Many people today change careers several times during their working lives.\n\nWhy is this happening? Is this a positive or negative development?" },
+    { "id": "W2-6", "kind": "Agree / disagree", "prompt": "Governments should spend more money on public transport than on building new roads.\n\nTo what extent do you agree or disagree?" },
+    { "id": "W2-7", "kind": "Discuss both views", "prompt": "Some people think that international tourism brings real benefits to local communities, while others believe it does more harm than good.\n\nDiscuss both these views and give your own opinion." },
+    { "id": "W2-8", "kind": "Advantages / disadvantages", "prompt": "Online shopping is gradually replacing traditional shops.\n\nDo the advantages of this trend outweigh the disadvantages?" },
+    { "id": "W2-9", "kind": "Causes / solutions", "prompt": "Food waste is a growing problem in many developed countries.\n\nWhat are the causes of this problem, and what can be done to reduce it?" },
+    { "id": "W2-10", "kind": "Agree / disagree", "prompt": "The best way to learn a foreign language is to live in a country where it is spoken.\n\nTo what extent do you agree or disagree?" }
+  ],
+  "models": {
+    "W1-2": "The line graph compares the amount of electricity produced from coal, wind and solar power in Country X over the 25 years from 2000.\n\nOverall, coal-fired generation declined steadily after 2005, while electricity from both renewable sources rose sharply. By the end of the period, wind had become the largest source, and solar had also overtaken coal.\n\nIn 2000, coal was by far the dominant source, generating 120 terawatt hours (TWh), compared with just 5 TWh from wind and virtually nothing from solar. Coal output peaked at 128 TWh in 2005, but then fell continuously, dropping to 85 TWh in 2015 and to only 30 TWh by 2025, a quarter of its original level.\n\nWind generation, by contrast, grew consistently throughout the period. It exceeded 25 TWh in 2010 and climbed to 70 TWh in 2020, having overtaken coal at some point between 2015 and 2020. By 2025, it had reached 88 TWh. Solar power was negligible until 2010 but expanded rapidly thereafter, rising from 15 TWh in 2015 to 64 TWh in 2025, more than double the figure for coal.",
+    "W2-2": "The shift towards remote work, accelerated by the pandemic, has prompted debate about whether working from home benefits everyone involved. While I accept that it offers significant advantages, I do not believe it is better for every employee or every employer.\n\nFor employees, the most obvious benefit is the time and money saved by not commuting. A worker who previously spent ninety minutes a day travelling can use that time to rest, exercise or care for family members, which is likely to improve both wellbeing and productivity. Employers, meanwhile, can reduce spending on office space and recruit talented staff who live far from the company's headquarters, widening the pool of potential candidates.\n\nHowever, these benefits come at a cost. Many people find it difficult to separate their working and personal lives at home, and some report working longer hours as a result. Younger employees in particular may miss out on the informal learning that happens when they sit near experienced colleagues; a quick question asked across a desk can be far more valuable than a scheduled video call. For employers, building a shared culture and encouraging innovation becomes harder when teams rarely meet in person.\n\nIn my view, therefore, the most effective arrangement is a hybrid model in which staff work from home on some days and in the office on others. This allows employees to enjoy greater flexibility while preserving opportunities for collaboration and mentoring. Of course, the ideal balance will vary according to the nature of the job.\n\nIn conclusion, although working from home brings clear benefits, I disagree that it is better for everyone. A flexible combination of remote and office-based work is likely to serve both employees and employers best."
+  },
+  "phrases": {
+    "task1": [
+      { "label": "Overview", "items": ["Overall, it is clear that…", "The most striking feature is…", "In general, … whereas …"] },
+      { "label": "Upward trends", "items": ["rose sharply / steadily", "climbed to a peak of…", "more than doubled", "increased significantly"] },
+      { "label": "Downward trends", "items": ["fell gradually", "declined steadily", "dropped to a low of…", "halved"] },
+      { "label": "Stability and change", "items": ["remained stable at…", "levelled off", "fluctuated between … and …", "reached a plateau"] },
+      { "label": "Comparing", "items": ["by contrast", "compared with…", "twice as many as…", "a considerably higher proportion", "the figure for X was slightly lower"] }
+    ],
+    "task2": [
+      { "label": "Introduction and position", "items": ["It is often argued that…", "While I accept that…, I believe…", "This essay will argue that…"] },
+      { "label": "Developing ideas", "items": ["The main reason for this is that…", "This is largely because…", "As a result,…", "This, in turn, leads to…"] },
+      { "label": "Examples", "items": ["For instance,…", "A clear example of this is…", "This is particularly true of…"] },
+      { "label": "Conceding and contrasting", "items": ["Admittedly,…", "Nevertheless,…", "On the other hand,…", "Despite this,…"] },
+      { "label": "Conclusion", "items": ["In conclusion,…", "On balance, I believe…", "To sum up,…"] }
+    ]
+  }
+}

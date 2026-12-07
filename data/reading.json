@@ -1,0 +1,189 @@
+{
+  "tests": [
+    {
+      "id": "R1",
+      "title": "Academic Reading Test 1",
+      "passages": [
+        {
+          "id": "R1-P1",
+          "title": "Bees in the City",
+          "minutes": 20,
+          "labelled": false,
+          "paragraphs": [
+            "Ten years ago, the idea of keeping bees on the roof of an office tower would have struck most people as eccentric. Today, rooftop hives can be found on hotels, banks and university buildings in cities from London to Toronto. Supporters argue that urban beekeeping helps to reverse the decline of pollinators, while also reconnecting city dwellers with the natural world. However, a growing number of ecologists are questioning whether the trend is as beneficial as it appears.",
+            "The appeal of urban beekeeping is easy to understand. Honeybees are among the most familiar insects, and the decline in their numbers, widely reported since the mid-2000s, has made them a symbol of environmental concern. Cities, perhaps surprisingly, can be good places for bees. Parks, gardens and street trees provide a variety of flowers throughout the season, and urban areas are generally free of the intensive pesticide use found on many farms. Some studies have even found that city hives produce more honey than rural ones, although this varies considerably between locations.",
+            "For businesses, a rooftop hive is also an attractive way to demonstrate environmental commitment. Companies frequently pay specialist firms to install and manage hives, and the honey is often given to staff or clients as a gift. Critics describe this as 'greenwashing': a visible gesture that does little to address a company's wider environmental impact.",
+            "The main ecological concern, however, is competition. The honeybee is only one of many pollinating species. In Britain alone, there are around 270 species of wild bee, most of which live alone rather than in colonies and nest in the ground or in hollow stems. These solitary bees are often more efficient pollinators of certain plants than honeybees, but they cannot compete with a hive that may contain 50,000 workers. Where hives are densely concentrated, researchers worry that honeybees may take the lion's share of the available nectar and pollen.",
+            "Evidence for this effect is beginning to accumulate. A study in Paris found that as the number of urban hives increased over several years, visits by wild pollinators to flowers in the city declined. In London, researchers calculated that the city's hives would need more flowering plants than are currently available to support them; in some boroughs, the density of hives was more than ten per square kilometre. The researchers stressed that their findings did not prove that honeybees were harming wild species, but argued that the risk was serious enough to justify caution.",
+            "Disease is a further concern. Honeybees can carry viruses and parasites that may spread to wild bees when they feed on the same flowers. Professional beekeepers usually monitor their colonies closely, but hives managed by inexperienced hobbyists may not be inspected regularly.",
+            "None of this means that urban beekeeping should be banned. Instead, many ecologists argue that the priority should be increasing the supply of food for all pollinators. Planting wildflowers, leaving areas of grass uncut and choosing street trees that flower at different times of year can benefit honeybees and wild bees alike. Some cities have begun to require that new hives be registered, so that their density can be monitored. In the end, the researchers suggest, anyone who wants to help bees would do better to plant flowers than to buy a hive."
+          ],
+          "groups": [
+            {
+              "title": "Questions 1–6",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                { "n": 1, "type": "tfng", "prompt": "Keeping bees in cities has become common only in recent years.", "answer": "TRUE" },
+                { "n": 2, "type": "tfng", "prompt": "Honeybee numbers started to fall in the mid-2000s.", "answer": "NOT GIVEN" },
+                { "n": 3, "type": "tfng", "prompt": "Pesticides are generally used less in cities than on many farms.", "answer": "TRUE" },
+                { "n": 4, "type": "tfng", "prompt": "City hives always produce more honey than rural hives.", "answer": "FALSE" },
+                { "n": 5, "type": "tfng", "prompt": "Most wild bee species in Britain live in large colonies.", "answer": "FALSE" },
+                { "n": 6, "type": "tfng", "prompt": "In parts of London, there were more than ten hives per square kilometre.", "answer": "TRUE" }
+              ]
+            },
+            {
+              "title": "Questions 7–10",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                { "n": 7, "type": "gap", "prompt": "Companies often give the honey from their hives to staff or ______.", "answer": ["clients"] },
+                { "n": 8, "type": "gap", "prompt": "Critics use the term ______ to describe a company hive as a superficial gesture.", "answer": ["greenwashing"] },
+                { "n": 9, "type": "gap", "prompt": "Many solitary bees nest in the ground or in ______.", "answer": ["hollow stems"] },
+                { "n": 10, "type": "gap", "prompt": "Some cities now require new hives to be ______ so that their density can be monitored.", "answer": ["registered"] }
+              ]
+            },
+            {
+              "title": "Questions 11–13",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                { "n": 11, "type": "mcq", "prompt": "According to the passage, why can cities be suitable for bees?", "options": ["A  They are warmer than rural areas.", "B  They offer a range of flowers through the season.", "C  They contain fewer predators.", "D  They have more professional beekeepers."], "answer": "B" },
+                { "n": 12, "type": "mcq", "prompt": "What did the London researchers conclude?", "options": ["A  Honeybees are definitely harming wild bees.", "B  The city lacks enough flowers to support its hives.", "C  Hives should be removed from city centres.", "D  Wild bees are more common than honeybees in London."], "answer": "B" },
+                { "n": 13, "type": "mcq", "prompt": "What does the writer suggest is the best way to help bees?", "options": ["A  banning hives in cities", "B  training hobby beekeepers", "C  planting more flowers", "D  using fewer pesticides"], "answer": "C" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "R1-P2",
+          "title": "The Bullwhip Effect",
+          "minutes": 20,
+          "labelled": true,
+          "paragraphs": [
+            "In the early 1990s, managers at Procter & Gamble noticed something strange about the demand for one of their best-known products, disposable nappies. Babies use nappies at a fairly steady rate, and retail sales reflected this: they rose and fell only slightly from week to week. Yet the orders that the company received from distributors swung up and down dramatically, and the orders it placed with its own suppliers of raw materials fluctuated even more. This pattern, in which small changes in consumer demand become larger and larger as they move up the supply chain, came to be known as the bullwhip effect, after the way a small movement of the wrist sends a much larger wave along a whip.",
+            "The phenomenon had in fact been described decades earlier. In the late 1950s, Jay Forrester, an engineer at the Massachusetts Institute of Technology, used computer simulations to show how delays and feedback in industrial systems could produce large swings in production. Later, MIT developed a classroom exercise known as the Beer Game, in which players manage a simple supply chain made up of a retailer, a wholesaler, a distributor and a brewery. Although customer demand in the game changes only once, and only slightly, players almost always end up with severe shortages followed by enormous surpluses of stock.",
+            "Researchers have identified several causes. The first is the way companies forecast demand. When a retailer sees a small increase in sales, it may assume the trend will continue and order extra stock as a safety buffer. The wholesaler, seeing this larger order, does the same, and so on up the chain. Each company acts sensibly on the information it has, but because each sees only the orders of the company immediately below it, rather than actual consumer demand, the distortions accumulate.",
+            "A second cause is order batching. Placing an order involves fixed costs, such as processing paperwork and arranging transport, so companies often order large quantities at intervals rather than small amounts continuously. A supplier may therefore receive nothing from a customer for three weeks and then a very large order in the fourth, even though the customer's own sales have been steady.",
+            "Pricing also plays a role. When manufacturers offer temporary discounts, retailers buy far more than they need and then stop ordering until their surplus has been sold. The resulting pattern of orders bears little relation to what consumers are actually buying. Finally, when a product is in short supply, customers may exaggerate their orders in the expectation that they will receive only a proportion of what they request. When the shortage ends, these inflated orders are suddenly cancelled.",
+            "The costs of the bullwhip effect are considerable. Companies hold excess inventory to cope with unpredictable orders, factories alternate between overtime and idle periods, and transport is used inefficiently. At the same time, customer service can suffer, because despite the extra stock, the right products are not always in the right place at the right time.",
+            "Fortunately, the effect can be reduced. The most important step is sharing information: if every company in the chain can see actual sales data from the point of sale, decisions no longer depend on guesses about the orders of others. Many large retailers now give their suppliers direct access to sales figures, and some allow suppliers to manage stock levels in their stores. Cutting ordering costs through electronic systems makes smaller, more frequent orders practical, while replacing temporary promotions with consistently low prices removes the incentive to stockpile. None of these solutions is entirely new, but advances in technology have made them far easier to implement."
+          ],
+          "groups": [
+            {
+              "title": "Questions 14–19",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+              "box": "List of Headings\ni  An old problem demonstrated through a game\nii  Why consumers buy more during a crisis\niii  Each company's forecasts add to the distortion\niv  The advantages of holding extra stock\nv  Why some orders arrive rarely but in large amounts\nvi  Special offers and shortages that distort orders\nvii  The price paid for unstable orders\nviii  Sharing real sales data as a remedy\nix  A technology that has eliminated the problem",
+              "options": ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix"],
+              "questions": [
+                { "n": 14, "type": "match", "prompt": "Paragraph B", "answer": "i" },
+                { "n": 15, "type": "match", "prompt": "Paragraph C", "answer": "iii" },
+                { "n": 16, "type": "match", "prompt": "Paragraph D", "answer": "v" },
+                { "n": 17, "type": "match", "prompt": "Paragraph E", "answer": "vi" },
+                { "n": 18, "type": "match", "prompt": "Paragraph F", "answer": "vii" },
+                { "n": 19, "type": "match", "prompt": "Paragraph G", "answer": "viii" }
+              ]
+            },
+            {
+              "title": "Questions 20–22",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                { "n": 20, "type": "mcq", "prompt": "What puzzled managers at Procter & Gamble?", "options": ["A  Retail sales of nappies were falling.", "B  Orders from distributors varied far more than retail sales.", "C  Suppliers could not deliver raw materials on time.", "D  Consumers were switching to other brands."], "answer": "B" },
+                { "n": 21, "type": "mcq", "prompt": "What typically happens in the Beer Game?", "options": ["A  Players keep stock levels stable.", "B  Customer demand changes many times.", "C  Players experience shortages followed by surpluses.", "D  The brewery has the smallest swings in orders."], "answer": "C" },
+                { "n": 22, "type": "mcq", "prompt": "What does the writer say about the solutions to the bullwhip effect?", "options": ["A  They only work for large retailers.", "B  Technology has made them easier to apply.", "C  They were developed very recently.", "D  They require higher prices."], "answer": "B" }
+              ]
+            },
+            {
+              "title": "Questions 23–26",
+              "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+              "questions": [
+                { "n": 23, "type": "gap", "prompt": "Because each company sees only the ______ of the company directly below it, errors build up.", "answer": ["orders"] },
+                { "n": 24, "type": "gap", "prompt": "Firms order in batches because every order has fixed ______.", "answer": ["costs"] },
+                { "n": 25, "type": "gap", "prompt": "Temporary ______ encourage retailers to buy more than they need.", "answer": ["discounts", "promotions"] },
+                { "n": 26, "type": "gap", "prompt": "One remedy is sharing data from the point of ______ with suppliers.", "answer": ["sale"] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "R1-P3",
+          "title": "Why Cities Run Hot",
+          "minutes": 20,
+          "labelled": true,
+          "paragraphs": [
+            "On a still summer evening, the centre of a large city can be several degrees warmer than the surrounding countryside. This phenomenon, known as the urban heat island, was first documented in the early nineteenth century by Luke Howard, an amateur meteorologist who recorded temperatures in and around London. Howard noticed that the city was consistently warmer at night, and suggested that the extra heat came from fuel burned in homes and factories. Two centuries later, scientists understand that the causes are more complex, and the problem has become far more pressing.",
+            "The most important factor is the materials that cities are built from. Asphalt, concrete and brick absorb large amounts of solar energy during the day and release it slowly after sunset. This explains why the difference between urban and rural temperatures is usually greatest at night rather than in the afternoon. Dark surfaces are particularly effective at absorbing heat: on a sunny day, a black asphalt road can reach temperatures above 60°C, while a nearby area of grass remains close to the air temperature.",
+            "The shape of a city also matters. In streets lined with tall buildings, heat radiating from the ground and walls is trapped rather than escaping into the sky, and the buildings reduce the wind that would otherwise carry warm air away. Meanwhile, the loss of vegetation removes one of nature's most effective cooling mechanisms. Trees and plants release water vapour through their leaves, a process called evapotranspiration, which cools the surrounding air in much the same way that sweating cools the human body. Finally, there is the heat produced directly by human activity: vehicles, air conditioners and industrial processes all add to the total.",
+            "Higher temperatures are not merely uncomfortable. During heatwaves, death rates rise sharply, particularly among elderly people and those with heart or lung conditions, and studies suggest that residents of the hottest neighbourhoods face the greatest risk. These neighbourhoods are frequently the poorest, with fewer parks and trees and more densely packed housing. The heat also increases demand for electricity as air conditioners work harder, which in turn can raise emissions of greenhouse gases and air pollutants, and the air conditioners themselves release heat into the street.",
+            "Cities around the world are experimenting with solutions. One of the simplest is to make surfaces more reflective. In Los Angeles, some streets have been coated with a light grey material, and measurements showed surface temperatures several degrees lower than on ordinary asphalt. 'Cool roofs', painted white or covered with reflective membranes, can reduce the temperature inside top-floor apartments and lower energy bills. Green roofs, covered with plants, offer similar benefits and also absorb rainwater, though they are considerably more expensive to install and maintain.",
+            "Planting trees remains one of the most effective strategies, and many cities have set ambitious targets for expanding their tree canopy. Medellín in Colombia, for example, created a network of 'green corridors' along roads and waterways, and the city reported noticeably lower temperatures in these areas. Trees, however, take years to mature and need space, water and maintenance. Experts therefore emphasise that no single measure is sufficient; the most successful approaches combine reflective materials, vegetation and building designs that allow air to circulate."
+          ],
+          "groups": [
+            {
+              "title": "Questions 27–31",
+              "instructions": "The passage has six paragraphs, A–F. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "questions": [
+                { "n": 27, "type": "match", "prompt": "a comparison between a natural process and a bodily function", "answer": "C" },
+                { "n": 28, "type": "match", "prompt": "the name of the person who first recorded the phenomenon", "answer": "A" },
+                { "n": 29, "type": "match", "prompt": "the reason the temperature difference is greatest after dark", "answer": "B" },
+                { "n": 30, "type": "match", "prompt": "a drawback of one type of roof", "answer": "E" },
+                { "n": 31, "type": "match", "prompt": "a link between income and exposure to heat", "answer": "D" }
+              ]
+            },
+            {
+              "title": "Questions 32–36",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                { "n": 32, "type": "tfng", "prompt": "Luke Howard was a professional scientist.", "answer": "FALSE" },
+                { "n": 33, "type": "tfng", "prompt": "Howard believed that burning fuel caused the city's higher temperatures.", "answer": "TRUE" },
+                { "n": 34, "type": "tfng", "prompt": "Grass can reach temperatures above 60°C on sunny days.", "answer": "FALSE" },
+                { "n": 35, "type": "tfng", "prompt": "Wind helps to lower temperatures in cities.", "answer": "TRUE" },
+                { "n": 36, "type": "tfng", "prompt": "Los Angeles plans to coat all of its streets with reflective material.", "answer": "NOT GIVEN" }
+              ]
+            },
+            {
+              "title": "Questions 37–40",
+              "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+              "questions": [
+                { "n": 37, "type": "short", "prompt": "What process allows plants to cool the air around them?", "answer": ["evapotranspiration"] },
+                { "n": 38, "type": "short", "prompt": "Which appliances release heat into the street while cooling buildings?", "answer": ["air conditioners", "air conditioner"] },
+                { "n": 39, "type": "short", "prompt": "Apart from providing cooling, what do green roofs absorb?", "answer": ["rainwater", "rain water", "rain"] },
+                { "n": 40, "type": "short", "prompt": "What did Medellín create along roads and waterways?", "answer": ["green corridors", "a network of green corridors"] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostic": {
+    "id": "RD",
+    "title": "The Paperback Revolution",
+    "minutes": 10,
+    "labelled": false,
+    "paragraphs": [
+      "Paperback books existed long before the twentieth century, but they were usually associated with low-quality fiction. In 1935, the British publisher Allen Lane set out to change this. According to a well-known story, Lane was waiting at a railway station after visiting a writer and could find nothing worth reading on sale. He decided to publish serious, well-written books at a price that ordinary people could afford.",
+      "The first ten Penguin titles, which included novels by established authors, cost sixpence each, about the same as a packet of cigarettes. Many in the publishing industry predicted failure. Booksellers worried that cheap books would reduce their profits, and some authors feared that sales of their hardback editions would suffer.",
+      "Lane, however, persuaded the retail chain Woolworths to place a large order, and sales quickly exceeded expectations. The covers were simple, using colour to show the type of book: orange for fiction, green for crime and dark blue for biography.",
+      "The success of Penguin changed the reading habits of a generation. During the Second World War, paperbacks were small enough to carry in a soldier's pocket, and they were sent in large numbers to troops. Today, paperbacks still account for a large share of book sales, although digital formats now compete with them."
+    ],
+    "groups": [
+      {
+        "title": "Questions 1–3",
+        "instructions": "Choose TRUE, FALSE or NOT GIVEN.",
+        "questions": [
+          { "n": 1, "type": "tfng", "prompt": "Paperback books were first invented in the 1930s.", "answer": "FALSE" },
+          { "n": 2, "type": "tfng", "prompt": "Allen Lane could not find a good book to buy at a station.", "answer": "TRUE" },
+          { "n": 3, "type": "tfng", "prompt": "Some authors were worried about losing hardback sales.", "answer": "TRUE" }
+        ]
+      },
+      {
+        "title": "Questions 4–6",
+        "instructions": "Complete the sentences. Write ONE WORD ONLY from the passage for each answer.",
+        "questions": [
+          { "n": 4, "type": "gap", "prompt": "The first Penguin books cost about the same as a packet of ______.", "answer": ["cigarettes"] },
+          { "n": 5, "type": "gap", "prompt": "Lane received a large order from the retailer ______.", "answer": ["Woolworths"] },
+          { "n": 6, "type": "gap", "prompt": "Green covers were used for ______ books.", "answer": ["crime"] }
+        ]
+      }
+    ]
+  }
+}

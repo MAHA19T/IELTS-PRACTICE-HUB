@@ -1,0 +1,78 @@
+{
+  "part1": [
+    { "id": "S1-work", "topic": "Work or studies", "questions": ["Do you work or are you a student?", "What do you like most about your job or your studies?", "Is there anything you would like to change about it?", "Do you think you will do the same kind of work in the future?"] },
+    { "id": "S1-home", "topic": "Your hometown", "questions": ["Where is your hometown?", "What do you like about living there?", "Has your hometown changed much in recent years?", "Would you recommend it to visitors? Why?"] },
+    { "id": "S1-food", "topic": "Food and cooking", "questions": ["What kind of food do you enjoy?", "Do you prefer eating at home or eating out?", "Did you learn to cook when you were younger?", "Is there any food you disliked as a child but enjoy now?"] },
+    { "id": "S1-tech", "topic": "Technology", "questions": ["How often do you use your phone each day?", "Which app do you find most useful?", "Do you think people spend too much time online?", "Was there any technology you really wanted when you were a child?"] },
+    { "id": "S1-weekend", "topic": "Weekends", "questions": ["What do you usually do at the weekend?", "Do you prefer busy or relaxing weekends?", "What did you do last weekend?", "Do you think weekends should be longer?"] },
+    { "id": "S1-transport", "topic": "Transport", "questions": ["How do you usually travel to work or school?", "Is public transport good where you live?", "Do you enjoy long journeys?", "How might transport change in the future?"] },
+    { "id": "S1-lang", "topic": "Learning languages", "questions": ["How many languages can you speak?", "Why are you learning English?", "What is the most difficult part of learning a language?", "Should children learn foreign languages at primary school?"] },
+    { "id": "S1-weather", "topic": "Weather", "questions": ["What is the weather like where you live?", "What is your favourite season?", "Does the weather affect your mood?", "How often do you check the weather forecast?"] }
+  ],
+  "part2": [
+    {
+      "id": "S2-skill",
+      "title": "Describe a skill you learned that has been useful to you.",
+      "bullets": ["what the skill is", "when and how you learned it", "how difficult it was to learn"],
+      "final": "and explain why this skill has been useful to you.",
+      "part3": ["What skills do young people need most today?", "Is it better to learn a skill from a teacher or by yourself?", "Why do some adults find it hard to learn new skills?", "How might the skills that employers want change in the future?"]
+    },
+    {
+      "id": "S2-place",
+      "title": "Describe a place you visited that you would like to go back to.",
+      "bullets": ["where it is", "when you went there", "what you did there"],
+      "final": "and explain why you would like to return.",
+      "part3": ["Why do people like travelling to new places?", "How has tourism changed in your country?", "What problems can tourism cause for local residents?", "Do you think people will travel more or less in the future?"]
+    },
+    {
+      "id": "S2-person",
+      "title": "Describe a person who has had an important influence on you.",
+      "bullets": ["who this person is", "how you know them", "what they have done"],
+      "final": "and explain how they have influenced you.",
+      "part3": ["What qualities make a good role model?", "Do celebrities have a positive influence on young people?", "Who has more influence on children: parents or friends?", "How has social media changed who people look up to?"]
+    },
+    {
+      "id": "S2-decision",
+      "title": "Describe a time when you had to make a difficult decision.",
+      "bullets": ["what the decision was", "when you made it", "what options you had"],
+      "final": "and explain why it was difficult.",
+      "part3": ["What kinds of decisions are hardest for young people?", "Should parents make important decisions for their children?", "Do people make better decisions alone or in groups?", "Why do some people find it hard to make decisions?"]
+    },
+    {
+      "id": "S2-tech",
+      "title": "Describe a piece of technology you could not live without.",
+      "bullets": ["what it is", "when you started using it", "how often you use it"],
+      "final": "and explain why it is so important to you.",
+      "part3": ["How has technology changed the way people work?", "Are there disadvantages to relying on technology?", "Should children's screen time be limited?", "Which new technologies will be important in the future?"]
+    },
+    {
+      "id": "S2-goal",
+      "title": "Describe a goal you hope to achieve in the future.",
+      "bullets": ["what the goal is", "when you set it", "what you are doing to achieve it"],
+      "final": "and explain why this goal is important to you.",
+      "part3": ["Why is it important for people to set goals?", "Do young people today have realistic goals?", "Is it better to have short-term or long-term goals?", "How can schools help students achieve their goals?"]
+    },
+    {
+      "id": "S2-story",
+      "title": "Describe a book, film or series that made you think.",
+      "bullets": ["what it was", "when you read or watched it", "what it was about"],
+      "final": "and explain why it made you think.",
+      "part3": ["Why do people enjoy stories?", "Can films be as educational as books?", "Should governments financially support the arts?", "How has the way people watch films changed?"]
+    },
+    {
+      "id": "S2-help",
+      "title": "Describe a time when you helped someone.",
+      "bullets": ["who you helped", "what the situation was", "what you did"],
+      "final": "and explain how you felt about helping this person.",
+      "part3": ["Why do some people volunteer?", "Should schools require students to do community service?", "Are people less helpful than they used to be?", "Who should be responsible for helping people in need: governments or individuals?"]
+    }
+  ],
+  "diagnostic": ["Let's talk about where you live. What do you like about the area where you live now?", "Why are you preparing for the IELTS test?", "How do you usually spend your free time, and why?"],
+  "phrases": [
+    { "label": "Buying time", "items": ["That's an interesting question. Let me think…", "I've never really thought about that, but…", "Well, it depends on…"] },
+    { "label": "Giving reasons", "items": ["The main reason is that…", "That's mainly because…", "What I like most about it is…"] },
+    { "label": "Examples", "items": ["For example, last year I…", "A good example of this is…", "Take my brother, for instance…"] },
+    { "label": "Contrast", "items": ["Having said that,…", "On the other hand,…", "Although…, I still think…"] },
+    { "label": "Speculating (Part 3)", "items": ["I suppose it's likely that…", "It could be argued that…", "In the long run, I imagine…"] }
+  ]
+}
