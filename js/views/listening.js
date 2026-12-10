@@ -6,6 +6,7 @@ import { createNarrator, ttsSupported, stopSpeaking } from '../speech.js';
 import { rawToBand } from '../scoring.js';
 import { addAttempt, doneItems } from '../store.js';
 import { celebration } from '../components/finish.js';
+import { learnBanner } from '../components/learnbanner.js';
 
 export async function renderList() {
   const data = await load('listening');
@@ -13,6 +14,7 @@ export async function renderList() {
   return h('div', {},
     h('a', { class: 'back', href: '#/practice' }, svgIcon('back'), t('nav.practice')),
     h('div', { class: 'page-head' }, h('h1', {}, 'Listening'), h('p', {}, t('listen.intro'))),
+    await learnBanner('listening', 'Listening'),
     !ttsSupported() ? h('div', { class: 'note warn' }, t('listen.noTts')) : null,
     data.tests.map((test) => h('div', { class: 'panel' },
       h('h2', {}, test.title),

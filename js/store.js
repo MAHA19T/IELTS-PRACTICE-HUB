@@ -24,6 +24,8 @@ const defaults = () => ({
   attempts: [],    // see addAttempt()
   badges: {},      // id -> ISO date earned
   vocab: {},       // wordId -> { box, due, seen }
+  lessons: {},     // lessonId -> { day, date, score, total }
+  learnLang: 'both', // lesson language: 'es' | 'en' | 'both'
   diagnosticDone: false
 });
 
@@ -120,6 +122,33 @@ export function addMinutes(minutes) {
   d.minutes = Math.round((d.minutes + minutes) * 10) / 10;
   save();
 }
+
+/**
+ * Record a finished lesson from the Learn section. XP only the first time;
+ * study minutes count towards the daily goal and the streak every time.
+ */
+export function completeLesson(id, { minutes = 0, score = 0, total = 0, xp = 15 } = {}) {
+  const first = !state.lessons[id];
+  state.lessons[id] = { day: todayKey(), date: new Date().toISOString(), score, total };
+  const d = dayEntry();
+  d.minutes = Math.round((d.minutes + minutes) * 10) / 10;
+  d.count += 1;
+  let gained = first ? xp : 0;
+  let goalReached = false;
+  if (!d.goalBonus && d.minutes >= state.profile.dailyMinutes) {
+    d.goalBonus = true;
+    gained += 50;
+    goalReached = true;
+  }
+  d.xp += gained;
+  state.xp += gained;
+  const newBadges = evaluateBadges();
+  save();
+  return { xpGained: gained, newBadges, goalReached, first };
+}
+
+export const lessonsDone = () => Object.keys(state.lessons || {}).length;
+export const lessonDoneToday = () => Object.values(state.lessons || {}).some((x) => x.day === todayKey());
 
 export function addXp(xp) {
   const d = dayEntry();
@@ -259,7 +288,8 @@ export const BADGES = [
   { id: 'vocab50', icon: '🧠', c: '#0FBF94' },
   { id: 'band7', icon: '⭐', c: '#FFAE1A' },
   { id: 'target', icon: '🎓', c: '#7B4DFF' },
-  { id: 'mock', icon: '🏁', c: '#1F1A4D' }
+  { id: 'mock', icon: '🏁', c: '#1F1A4D' },
+  { id: 'scholar', icon: '📚', c: '#0FBF94' }
 ];
 
 function evaluateBadges() {
@@ -267,7 +297,7 @@ function evaluateBadges() {
   const give = (id) => {
     if (!state.badges[id]) { state.badges[id] = new Date().toISOString(); earned.push(id); }
   };
-  if (state.attempts.length > 0) give('first');
+  if (state.attempts.length > 0 || lessonsDone() > 0) give('first');
   if (state.diagnosticDone) give('diagnostic');
   const s = streak();
   if (s >= 3) give('streak3');
@@ -284,6 +314,7 @@ function evaluateBadges() {
   const ov = overallBand(lb);
   if (ov !== null && ov >= state.profile.targetOverall) give('target');
   if (countType('mock') >= 1) give('mock');
+  if (lessonsDone() >= 10) give('scholar');
   return earned;
 }
 

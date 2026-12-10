@@ -1,12 +1,12 @@
 // Offline support: serve the app shell from cache and refresh it in the background.
-const CACHE = 'iph-v2';
+const CACHE = 'iph-v3';
 const SHELL = [
   './', 'index.html', 'css/styles.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'js/app.js', 'js/ui.js', 'js/i18n.js', 'js/store.js', 'js/data.js', 'js/scoring.js', 'js/speech.js', 'js/ai.js', 'js/charts.js', 'js/plan.js',
-  'js/components/quiz.js', 'js/components/finish.js', 'js/components/feedback.js', 'js/components/level.js',
+  'js/lessons.js', 'js/components/quiz.js', 'js/components/finish.js', 'js/components/feedback.js', 'js/components/level.js', 'js/components/learnbanner.js',
   'js/views/home.js', 'js/views/practice.js', 'js/views/listening.js', 'js/views/reading.js', 'js/views/writing.js', 'js/views/speaking.js',
-  'js/views/vocab.js', 'js/views/flows.js', 'js/views/progress.js', 'js/views/settings.js', 'js/views/onboarding.js',
-  'data/listening.json', 'data/reading.json', 'data/writing.json', 'data/speaking.json', 'data/vocab.json'
+  'js/views/vocab.js', 'js/views/flows.js', 'js/views/progress.js', 'js/views/settings.js', 'js/views/onboarding.js', 'js/views/learn.js',
+  'data/listening.json', 'data/reading.json', 'data/writing.json', 'data/speaking.json', 'data/vocab.json', 'data/lessons.json'
 ];
 
 self.addEventListener('install', (e) => {

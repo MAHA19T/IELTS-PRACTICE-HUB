@@ -61,6 +61,23 @@ Each passage has `paragraphs` (array of strings), `labelled` (`true` to show A, 
 ### Vocabulary (`data/vocab.json`)
 `{ "id", "w", "pos", "es", "def", "ex" }`. Keep definitions short and example sentences natural.
 
+### Lessons (`data/lessons.json`)
+Lessons are grouped in `modules` (`grammar`, `listening`, `reading`, `writing`, `speaking`, `vocabulary`). Every text a learner reads as explanation is a pair `{ "es": "...", "en": "..." }` so the Spanish / English / both switch works; English examples stay in English.
+
+A lesson is `{ "id", "title": {es, en}, "minutes", "blocks": [...], "check": [...] }`. Block types (`"t"`):
+
+| `t` | Fields |
+|---|---|
+| `p` | `es`, `en`: a paragraph |
+| `points` | `es`, `en`: two lists of the same length |
+| `box` | `title` {es, en}, `es`, `en`: a key idea |
+| `table` | `head` {es: [...], en: [...]}, `rows`: cells are a string or {es, en} |
+| `examples` | `items`: `{ "en", "es" }` (translation) or `{ "en", "note": {es, en} }` (explanation) |
+| `mistakes` | `items`: `{ "wrong", "right", "es", "en" }` |
+| `template` | `title` {es, en}, `lines`: English lines; `[placeholders]` are highlighted |
+
+`check` holds at least two questions: `{ "q": {es, en}, "options": [string or {es, en}], "answer": index, "why": {es, en} }`. Explain in plain language and check every rule against an official IELTS source.
+
 ## Translations / Traducciones
 Interface strings are in `js/i18n.js`. To add a language, copy the `en` block, translate the values and add a button in Settings.
 

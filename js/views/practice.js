@@ -11,6 +11,8 @@ export function render() {
     h('h3', {}, title), h('p', {}, desc));
   return h('div', {},
     h('div', { class: 'page-head' }, h('h1', {}, t('practice.title')), h('p', {}, t('practice.sub'))),
+    h('a', { class: 'learn-cta m-grammar', href: '#/learn' }, h('span', { class: 'lc-icon' }, svgIcon('lesson')),
+      h('span', { class: 'lc-text' }, h('strong', {}, t('learn.practiceBanner')), h('span', { class: 'tiny' }, t('learn.bannerCta'))), svgIcon('chevron', 'lc-go')),
     h('div', { class: 'grid grid-2' },
       tile('listen', '#/listening', 'listening', 'Listening', t('practice.l'), b.listening),
       tile('read', '#/reading', 'reading', 'Reading', t('practice.r'), b.reading),

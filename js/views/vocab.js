@@ -4,6 +4,7 @@ import { load } from '../data.js';
 import { getState, update, addAttempt, todayKey } from '../store.js';
 import { celebration } from '../components/finish.js';
 import { ttsSupported, sayOnce } from '../speech.js';
+import { learnBanner } from '../components/learnbanner.js';
 
 const INTERVALS = [0, 1, 2, 4, 7, 14, 30]; // days per Leitner box
 
@@ -21,6 +22,7 @@ export async function render(ctx, mode = 'cards') {
   const page = h('div', {},
     h('a', { class: 'back', href: '#/practice' }, svgIcon('back'), t('nav.practice')),
     h('div', { class: 'page-head' }, h('h1', {}, t('vocab.title')), h('p', {}, t('vocab.intro'))),
+    await learnBanner('vocabulary', t('vocab.title')),
     h('div', { class: 'kpis', style: { marginBottom: '16px' } },
       kpi(learned, t('vocab.learned')), kpi(due.length, t('vocab.due')), kpi(fresh.length, t('vocab.new')), kpi(data.words.length, t('vocab.total'))),
     h('div', { class: 'seg', style: { marginBottom: '14px' } },

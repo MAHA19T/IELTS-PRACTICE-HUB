@@ -6,6 +6,7 @@ import { startCapture, sttSupported, recordSupported, sayOnce, stopSpeaking, tts
 import { addAttempt, doneItems, getState, updateAttempt, roundHalf } from '../store.js';
 import { celebration } from '../components/finish.js';
 import { freeFeedback, aiBox } from '../components/feedback.js';
+import { learnBanner } from '../components/learnbanner.js';
 import { gradeSpeaking } from '../ai.js';
 
 export async function renderHub() {
@@ -14,6 +15,7 @@ export async function renderHub() {
   return h('div', {},
     h('a', { class: 'back', href: '#/practice' }, svgIcon('back'), t('nav.practice')),
     h('div', { class: 'page-head' }, h('h1', {}, 'Speaking'), h('p', {}, t('speak.intro'))),
+    await learnBanner('speaking', 'Speaking'),
     supportNote(),
     h('div', { class: 'panel' },
       h('h2', {}, t('speak.fullTitle')), h('p', { class: 'muted' }, t('speak.fullDesc')),

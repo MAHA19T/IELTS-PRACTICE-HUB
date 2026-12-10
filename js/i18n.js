@@ -151,7 +151,24 @@ const dict = {
     'badge.vocab50.n': 'Diccionario', 'badge.vocab50.d': 'Repasa 50 tarjetas',
     'badge.band7.n': 'Banda 7', 'badge.band7.d': 'Logra 7.0 en alguna sección',
     'badge.target.n': '¡Meta alcanzada!', 'badge.target.d': 'Tu banda general llega a tu meta',
-    'badge.mock.n': 'Prueba de fuego', 'badge.mock.d': 'Termina un simulacro completo'
+    'badge.mock.n': 'Prueba de fuego', 'badge.mock.d': 'Termina un simulacro completo',
+    'nav.learn': 'Aprender',
+    'learn.title': 'Aprender', 'learn.sub': 'Lecciones cortas en español e inglés: gramática, estructura y estrategias para cada sección del examen.',
+    'learn.progress': '{done} de {total} lecciones completadas', 'learn.lessons': '{n} lecciones', 'learn.min': '{n} min',
+    'learn.next': 'Tu siguiente lección', 'learn.nextWhy': 'Elegida según tu sección más baja.', 'learn.start': 'Empezar', 'learn.continue': 'Continuar',
+    'learn.allDone': '¡Completaste todas las lecciones! Repásalas cuando quieras antes del examen.',
+    'learn.langLabel': 'Idioma de la lección', 'learn.langBoth': 'Ambos',
+    'learn.check': 'Comprueba lo que aprendiste', 'learn.checkSub': 'Responde para terminar la lección.',
+    'learn.correct': '¡Correcto!', 'learn.wrong': 'No exactamente.', 'learn.answerAll': 'Responde todas las preguntas para terminar.',
+    'learn.finish': 'Terminar lección', 'learn.again': 'Repasar otra vez', 'learn.done': 'Lección completada',
+    'learn.score': '{score} de {total} correctas', 'learn.reviewed': 'Repaso registrado: el tiempo cuenta para tu meta del día.',
+    'learn.nextLesson': 'Siguiente lección', 'learn.backModule': 'Volver al módulo', 'learn.practice': 'Practicar {skill}',
+    'learn.moduleDone': 'Módulo completo', 'learn.lessonN': 'Lección {n}', 'learn.listen': 'Escuchar en inglés',
+    'learn.wrongLabel': 'Incorrecto', 'learn.rightLabel': 'Correcto', 'learn.template': 'Plantilla',
+    'learn.banner': 'Aprende la estructura y las estrategias de {skill} antes de practicar.', 'learn.bannerCta': 'Ver lecciones',
+    'learn.practiceBanner': '¿Primera vez con el IELTS? Aprende cómo funciona cada sección y la gramática que más se califica.',
+    'plan.lessonMeta': 'Lección: {title}',
+    'badge.scholar.n': 'Estudioso', 'badge.scholar.d': 'Completa 10 lecciones'
   },
   en: {
     'level.none': 'Finish a practice to see your level.', 'level.overallBand': 'Estimated overall band', 'level.partialBand': 'Estimated overall band (partial)',
@@ -301,7 +318,24 @@ const dict = {
     'badge.vocab50.n': 'Word bank', 'badge.vocab50.d': 'Review 50 cards',
     'badge.band7.n': 'Band 7', 'badge.band7.d': 'Reach 7.0 in any section',
     'badge.target.n': 'Goal reached!', 'badge.target.d': 'Your overall band reaches your goal',
-    'badge.mock.n': 'Trial by fire', 'badge.mock.d': 'Finish a full mock exam'
+    'badge.mock.n': 'Trial by fire', 'badge.mock.d': 'Finish a full mock exam',
+    'nav.learn': 'Learn',
+    'learn.title': 'Learn', 'learn.sub': 'Short lessons in Spanish and English: grammar, structure and strategies for every part of the exam.',
+    'learn.progress': '{done} of {total} lessons completed', 'learn.lessons': '{n} lessons', 'learn.min': '{n} min',
+    'learn.next': 'Your next lesson', 'learn.nextWhy': 'Picked from your lowest section.', 'learn.start': 'Start', 'learn.continue': 'Continue',
+    'learn.allDone': 'You have completed every lesson! Review them any time before the exam.',
+    'learn.langLabel': 'Lesson language', 'learn.langBoth': 'Both',
+    'learn.check': 'Check what you learned', 'learn.checkSub': 'Answer to finish the lesson.',
+    'learn.correct': 'Correct!', 'learn.wrong': 'Not quite.', 'learn.answerAll': 'Answer every question to finish.',
+    'learn.finish': 'Finish lesson', 'learn.again': 'Review again', 'learn.done': 'Lesson complete',
+    'learn.score': '{score} of {total} correct', 'learn.reviewed': 'Review recorded: the time counts towards your daily goal.',
+    'learn.nextLesson': 'Next lesson', 'learn.backModule': 'Back to module', 'learn.practice': 'Practise {skill}',
+    'learn.moduleDone': 'Module complete', 'learn.lessonN': 'Lesson {n}', 'learn.listen': 'Listen in English',
+    'learn.wrongLabel': 'Wrong', 'learn.rightLabel': 'Right', 'learn.template': 'Template',
+    'learn.banner': 'Learn the structure and strategies for {skill} before you practise.', 'learn.bannerCta': 'See lessons',
+    'learn.practiceBanner': 'New to IELTS? Learn how each section works and the grammar that is marked most.',
+    'plan.lessonMeta': 'Lesson: {title}',
+    'badge.scholar.n': 'Scholar', 'badge.scholar.d': 'Complete 10 lessons'
   }
 };
 

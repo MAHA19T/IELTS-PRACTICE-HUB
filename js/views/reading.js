@@ -4,6 +4,7 @@ import { load, findPassage } from '../data.js';
 import { renderGroups } from '../components/quiz.js';
 import { rawToBand } from '../scoring.js';
 import { addAttempt, doneItems } from '../store.js';
+import { learnBanner } from '../components/learnbanner.js';
 import { celebration } from '../components/finish.js';
 
 const LETTERS = 'ABCDEFGHIJ';
@@ -14,6 +15,7 @@ export async function renderList() {
   return h('div', {},
     h('a', { class: 'back', href: '#/practice' }, svgIcon('back'), t('nav.practice')),
     h('div', { class: 'page-head' }, h('h1', {}, 'Reading'), h('p', {}, t('read.intro'))),
+    await learnBanner('reading', 'Reading'),
     data.tests.map((test) => h('div', { class: 'panel' },
       h('h2', {}, test.title),
       h('div', { class: 'rows' }, test.passages.map((p, i) => h('a', { class: 'row-link', href: `#/reading/${p.id}` },

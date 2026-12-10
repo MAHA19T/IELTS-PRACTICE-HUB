@@ -11,6 +11,7 @@
 ## Español
 
 ### Qué incluye
+- **Aprender:** 28 lecciones cortas en **español, inglés o ambos** (tú eliges) para Gramática, Listening, Reading, Writing, Speaking y Vocabulario: cómo se califica cada sección, estructuras y plantillas, errores comunes de hispanohablantes, ejemplos con audio y un mini quiz al final de cada lección.
 - **Diagnóstico de 35 min** para conocer tu banda de partida en las cuatro habilidades.
 - **Listening:** test completo de 40 preguntas en 4 partes, con voces británicas, australianas y estadounidenses (texto a voz del navegador). Modo práctica (pausar, repetir, velocidad) y modo examen (una sola reproducción).
 - **Reading:** 3 pasajes académicos, 40 preguntas (True/False/Not Given, matching headings, completar oraciones, opción múltiple, respuesta corta) con cronómetro.
@@ -36,6 +37,7 @@
 ## English
 
 ### Features
+- **Learn:** 28 short lessons in **Spanish, English or both** (your choice) for Grammar, Listening, Reading, Writing, Speaking and Vocabulary: how each section is marked, structures and templates, common mistakes for Spanish speakers, examples with audio and a short quiz at the end of each lesson.
 - **35-minute diagnostic** to find your starting band in all four skills.
 - **Listening:** a full 40-question, 4-part test with UK, Australian and US voices (browser text-to-speech). Practice mode (pause, replay, speed) and exam mode (plays once).
 - **Reading:** 3 academic passages, 40 questions of every common type, with a timer.
@@ -78,9 +80,11 @@ js/scoring.js         Band conversion and Writing/Speaking analysis
 js/speech.js          Text-to-speech, speech-to-text, recording, pause detection
 js/ai.js              Optional AI grading with the learner's own key
 js/plan.js            Daily plan
+js/lessons.js         Learn section helpers (progress, next lesson)
 js/i18n.js            Spanish / English strings
 js/views/*.js         Screens
 data/*.json           Practice content (add questions here)
+data/lessons.json     Bilingual lessons for the Learn section
 ```
 
 ## Contributing / Contribuir

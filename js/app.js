@@ -13,10 +13,14 @@ import * as Flows from './views/flows.js';
 import * as Progress from './views/progress.js';
 import * as Settings from './views/settings.js';
 import * as Onboarding from './views/onboarding.js';
+import * as Learn from './views/learn.js';
 
 const routes = [
   [/^$/, () => Home.render(), 'home'],
   [/^onboarding$/, () => Onboarding.render(), null],
+  [/^learn$/, () => Learn.renderHub(), 'learn'],
+  [/^learn\/([\w-]+)$/, (m) => Learn.renderModule(m[1]), 'learn'],
+  [/^learn\/([\w-]+)\/([\w-]+)$/, (m, ctx) => Learn.renderLesson(m[1], m[2], ctx), 'learn'],
   [/^practice$/, () => Practice.render(), 'practice'],
   [/^diagnostic$/, (m, ctx) => Flows.renderDiagnostic(ctx), 'practice'],
   [/^mock$/, (m, ctx) => Flows.renderMock(ctx), 'practice'],

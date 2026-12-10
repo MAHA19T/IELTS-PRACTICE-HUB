@@ -6,6 +6,7 @@ import { renderTaskChart, chartSummary } from '../charts.js';
 import { addAttempt, doneItems, updateAttempt, roundHalf } from '../store.js';
 import { celebration } from '../components/finish.js';
 import { freeFeedback, aiBox } from '../components/feedback.js';
+import { learnBanner } from '../components/learnbanner.js';
 import { gradeWriting } from '../ai.js';
 
 export async function renderList() {
@@ -17,6 +18,7 @@ export async function renderList() {
   return h('div', {},
     h('a', { class: 'back', href: '#/practice' }, svgIcon('back'), t('nav.practice')),
     h('div', { class: 'page-head' }, h('h1', {}, 'Writing'), h('p', {}, t('write.intro'))),
+    await learnBanner('writing', 'Writing'),
     h('div', { class: 'panel' }, h('h2', {}, 'Task 1'), h('p', { class: 'muted small' }, t('write.t1info')), h('div', { class: 'rows' }, data.task1.map((x) => row(x, 1)))),
     h('div', { class: 'panel' }, h('h2', {}, 'Task 2'), h('p', { class: 'muted small' }, t('write.t2info')), h('div', { class: 'rows' }, data.task2.map((x) => row(x, 2)))));
 }

@@ -53,6 +53,9 @@ export const ICONS = {
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 16.2-4.2-4.2-1.4 1.4 5.6 5.6 11-11-1.4-1.4z"/></svg>',
   back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg>',
   volume: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>',
+  lesson: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 8.5 12 14l9-4.5V16h2V8.5zM5 12.7v3.8c0 1.9 3.1 3.5 7 3.5s7-1.6 7-3.5v-3.8L12 16.2z"/></svg>',
+  grammar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h-2L2 19h2.3l1.4-4.2h5.6L12.7 19H15zM6.4 12.7 8.5 6.4l2.1 6.3zM17.2 9a3.8 3.8 0 0 0-3.2 1.6l1.6 1c.4-.5.9-.8 1.6-.8.9 0 1.6.6 1.6 1.4v.3l-1.9.1c-2 .2-3.2 1.2-3.2 2.8 0 1.6 1.2 2.7 2.9 2.7 1 0 1.7-.4 2.3-1V19H22v-5.8C22 10.7 20.1 9 17.2 9zm-.4 8c-.8 0-1.2-.4-1.2-1 0-.7.5-1 1.5-1.1l1.7-.1v.4c0 1-.9 1.8-2 1.8z"/></svg>',
+  chevron: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 18.6 10 20l8-8-8-8-1.4 1.4 6.6 6.6z"/></svg>',
   sparkle: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7zM19 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg>'
 };
 

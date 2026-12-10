@@ -2,7 +2,8 @@
 // and what the learner has already practised.
 import { load } from './data.js';
 import { getState, recentBands, didTypeToday, doneItems, SKILLS, todayKey } from './store.js';
-import { t } from './i18n.js';
+import { t, lang } from './i18n.js';
+import { loadLessons, recommend, doneToday } from './lessons.js';
 
 function nextUndone(list, type) {
   const done = doneItems(type);
@@ -49,5 +50,15 @@ export async function todayPlan() {
     const extra = weakest === 'writing' ? make.writing1() : make[weakest]();
     if (!items.some((i) => i.href === extra.href)) items.push({ ...extra, extra: true });
   }
-  return items.map((i) => ({ ...i, done: didTypeToday(i.type) }));
+  // A short lesson from the Learn section: the one finished today, or the next recommended one.
+  try {
+    const lessons = await loadLessons();
+    const pick = doneToday(lessons) || recommend(lessons);
+    if (pick) {
+      const item = { type: 'lesson', title: `${t('nav.learn')} · ${pick.mod.title[lang()]}`, meta: pick.lesson.title[lang()],
+        minutes: pick.lesson.minutes, href: `#/learn/${pick.mod.id}/${pick.lesson.id}`, done: !!pick.date };
+      items.splice(st.diagnosticDone ? 0 : 1, 0, item);
+    }
+  } catch (e) { /* lessons are optional in the plan */ }
+  return items.map((i) => ({ ...i, done: i.done ?? didTypeToday(i.type) }));
 }

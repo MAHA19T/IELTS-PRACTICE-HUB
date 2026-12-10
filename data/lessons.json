@@ -1,0 +1,3412 @@
+{
+ "version": 1,
+ "modules": [
+  {
+   "id": "grammar",
+   "skill": "grammar",
+   "title": {
+    "es": "Gramática",
+    "en": "Grammar"
+   },
+   "desc": {
+    "es": "Las estructuras que suben tu Grammatical Range and Accuracy en Writing y Speaking.",
+    "en": "The structures that raise your Grammatical Range and Accuracy in Writing and Speaking."
+   },
+   "lessons": [
+    {
+     "id": "g-tenses",
+     "title": {
+      "es": "Los tiempos verbales que más usarás",
+      "en": "The tenses you will use most"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "No necesitas todos los tiempos verbales por igual. En el IELTS cinco hacen casi todo el trabajo, y elegir el correcto para cada contexto es parte de tu calificación de Grammatical Range and Accuracy.",
+       "en": "You don't need every tense equally. In IELTS five of them do most of the work, and choosing the right one for each context is part of your Grammatical Range and Accuracy score."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Tiempo",
+         "Cuándo usarlo en el IELTS",
+         "Ejemplo"
+        ],
+        "en": [
+         "Tense",
+         "When to use it in IELTS",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "Present simple",
+         {
+          "es": "Hechos, opiniones, rutinas (Speaking Part 1)",
+          "en": "Facts, opinions, routines (Speaking Part 1)"
+         },
+         "I work in logistics."
+        ],
+        [
+         "Present continuous",
+         {
+          "es": "Situaciones temporales y tendencias actuales",
+          "en": "Temporary situations and current trends"
+         },
+         "More people are working from home."
+        ],
+        [
+         "Present perfect",
+         {
+          "es": "Experiencias y cambios hasta hoy",
+          "en": "Experiences and changes up to now"
+         },
+         "I have lived in Toronto since 2022."
+        ],
+        [
+         "Past simple",
+         {
+          "es": "Años terminados en Task 1; historias en Part 2",
+          "en": "Finished years in Task 1; stories in Part 2"
+         },
+         "Sales rose to 40% in 2010."
+        ],
+        [
+         "Past perfect",
+         {
+          "es": "Algo que pasó antes de otro momento pasado",
+          "en": "Something before another past moment"
+         },
+         "By 2020, solar had overtaken coal."
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Since y for",
+        "en": "Since and for"
+       },
+       "es": "Since + un momento (since 2022). For + una duración (for four years). Los dos van con present perfect: «I have lived here for four years», nunca «I live here since four years».",
+       "en": "Since + a point in time (since 2022). For + a length of time (for four years). Both go with the present perfect: 'I have lived here for four years', never 'I live here since four years'."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "I live in Toronto since 2022.",
+         "right": "I have lived in Toronto since 2022.",
+         "es": "En español decimos «vivo aquí desde 2022» en presente; en inglés va present perfect.",
+         "en": "Spanish uses the present here; English needs the present perfect."
+        },
+        {
+         "wrong": "In 2010 the number has increased.",
+         "right": "In 2010 the number increased.",
+         "es": "Con un año ya terminado se usa past simple, no present perfect.",
+         "en": "A finished time (2010) takes the past simple, not the present perfect."
+        },
+        {
+         "wrong": "The graph is showing the sales of cars.",
+         "right": "The graph shows car sales.",
+         "es": "Lo que muestra una gráfica es un hecho: present simple.",
+         "en": "What a chart shows is a fact: present simple."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Elige la oración correcta para Writing Task 1 (datos de 2005).",
+        "en": "Choose the correct sentence for Writing Task 1 (data from 2005)."
+       },
+       "options": [
+        "Coal production has peaked in 2005.",
+        "Coal production peaked in 2005.",
+        "Coal production is peaking in 2005."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Un año terminado lleva past simple.",
+        "en": "A finished year takes the past simple."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: I ___ English for three years (y sigo estudiando).",
+        "en": "Complete: I ___ English for three years (and I still do)."
+       },
+       "options": [
+        "study",
+        "am studying",
+        "have been studying"
+       ],
+       "answer": 2,
+       "why": {
+        "es": "Acción que empezó en el pasado y continúa: present perfect continuous.",
+        "en": "An action that started in the past and continues: present perfect continuous."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g-complex",
+     "title": {
+      "es": "Oraciones complejas",
+      "en": "Complex sentences"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Para banda 7 los examinadores buscan una variedad de estructuras complejas. La forma más sencilla de lograrlo es unir dos ideas en una sola oración con palabras como which, who, although, whereas, because o if.",
+       "en": "For band 7, examiners look for a variety of complex structures. The simplest way to get there is to join two ideas in one sentence with words such as which, who, although, whereas, because or if."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Conector",
+         "Función",
+         "Ejemplo"
+        ],
+        "en": [
+         "Linker",
+         "Job",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "although / even though",
+         {
+          "es": "Contraste dentro de la oración",
+          "en": "Contrast inside one sentence"
+         },
+         "Although remote work saves time, it can feel isolating."
+        ],
+        [
+         "whereas / while",
+         {
+          "es": "Comparar dos datos",
+          "en": "Comparing two facts"
+         },
+         "Wind rose sharply, whereas coal fell."
+        ],
+        [
+         "which (con coma)",
+         {
+          "es": "Agregar información sobre algo",
+          "en": "Adding information about something"
+         },
+         "Solar grew fastest, which surprised analysts."
+        ],
+        [
+         "who",
+         {
+          "es": "Personas",
+          "en": "People"
+         },
+         "Employees who commute daily spend more on transport."
+        ],
+        [
+         "because / since",
+         {
+          "es": "Causa",
+          "en": "Cause"
+         },
+         "Prices rose because demand was higher than supply."
+        ],
+        [
+         "in order to / so that",
+         {
+          "es": "Propósito",
+          "en": "Purpose"
+         },
+         "Cities plant trees in order to reduce heat."
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Which con coma, that sin coma",
+        "en": "Which with a comma, that without"
+       },
+       "es": "Después de una coma solo puedes usar which (cosas) o who (personas), nunca that: «Toronto, which is in Ontario, ...». Sin coma, cuando la información es necesaria para saber de qué hablas, puedes usar that: «The city that I live in...».",
+       "en": "After a comma you can only use which (things) or who (people), never that: 'Toronto, which is in Ontario, ...'. Without a comma, when the information identifies what you mean, you can use that: 'The city that I live in...'."
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "Although the cost of living is high, many young people move to big cities because jobs are easier to find.",
+         "es": "Aunque el costo de vida es alto, muchos jóvenes se mudan a las grandes ciudades porque es más fácil encontrar trabajo."
+        },
+        {
+         "en": "Online shopping, which grew rapidly after 2020, has changed how people spend their weekends.",
+         "es": "Las compras en línea, que crecieron rápidamente después de 2020, han cambiado cómo la gente pasa sus fines de semana."
+        }
+       ]
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "Although it is expensive, but people buy it.",
+         "right": "Although it is expensive, people buy it.",
+         "es": "En español decimos «aunque..., pero», en inglés although y but no van juntos: elige uno.",
+         "en": "Although and but never go together: choose one."
+        },
+        {
+         "wrong": "Toronto, that is in Ontario, is a big city.",
+         "right": "Toronto, which is in Ontario, is a big city.",
+         "es": "Después de coma usa which, no that.",
+         "en": "After a comma, use which, not that."
+        },
+        {
+         "wrong": "Despite it is expensive, people buy it.",
+         "right": "Despite the high price, people buy it.",
+         "es": "Despite va seguido de un sustantivo o de -ing, no de una oración completa.",
+         "en": "Despite is followed by a noun or an -ing form, not a full clause."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which sentence is correct?"
+       },
+       "options": [
+        "Despite it rained, we went out.",
+        "Despite the rain, we went out.",
+        "Despite of the rain, we went out."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Despite + sustantivo, y sin «of».",
+        "en": "Despite + noun, and no 'of'."
+       }
+      },
+      {
+       "q": {
+        "es": "Elige el mejor conector: Men preferred sports, ___ women preferred cultural activities.",
+        "en": "Choose the best linker: Men preferred sports, ___ women preferred cultural activities."
+       },
+       "options": [
+        "because",
+        "whereas",
+        "so that"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Whereas compara dos datos que contrastan.",
+        "en": "Whereas compares two contrasting facts."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g-conditionals",
+     "title": {
+      "es": "Condicionales",
+      "en": "Conditionals"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Las condicionales son la forma más rápida de mostrar rango gramatical en Writing Task 2 y en Speaking Part 3, donde hablas de causas, soluciones y situaciones hipotéticas.",
+       "en": "Conditionals are the quickest way to show grammatical range in Writing Task 2 and Speaking Part 3, where you discuss causes, solutions and hypothetical situations."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Tipo",
+         "Estructura",
+         "Uso",
+         "Ejemplo"
+        ],
+        "en": [
+         "Type",
+         "Form",
+         "Use",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "Zero",
+         "If + present, present",
+         {
+          "es": "Verdades generales",
+          "en": "General truths"
+         },
+         "If you heat ice, it melts."
+        ],
+        [
+         "First",
+         "If + present, will + verb",
+         {
+          "es": "Resultado probable",
+          "en": "Likely result"
+         },
+         "If governments tax sugar, consumption will fall."
+        ],
+        [
+         "Second",
+         "If + past, would + verb",
+         {
+          "es": "Hipotético o irreal hoy",
+          "en": "Hypothetical or unreal now"
+         },
+         "If I had more time, I would volunteer."
+        ],
+        [
+         "Third",
+         "If + past perfect, would have + participle",
+         {
+          "es": "Pasado que no ocurrió",
+          "en": "A past that did not happen"
+         },
+         "If I had started earlier, I would have finished."
+        ],
+        [
+         "Mixed",
+         "If + past perfect, would + verb",
+         {
+          "es": "Pasado que cambia el presente",
+          "en": "A past that changes the present"
+         },
+         "If I hadn't moved to Canada, I wouldn't speak English so well."
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Alternativas a if (banda 7+)",
+        "en": "Alternatives to if (band 7+)"
+       },
+       "es": "Unless (a menos que), provided that (siempre que), as long as (mientras), otherwise (de lo contrario). Ejemplo: «Unless cities invest in public transport, traffic will get worse.»",
+       "en": "Unless, provided that, as long as, otherwise. Example: 'Unless cities invest in public transport, traffic will get worse.'"
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "If I would have money, I would travel.",
+         "right": "If I had money, I would travel.",
+         "es": "Nunca pongas would en la parte del if.",
+         "en": "Never put would in the if-clause."
+        },
+        {
+         "wrong": "If I will finish early, I will call you.",
+         "right": "If I finish early, I will call you.",
+         "es": "Después de if va presente, aunque hables del futuro.",
+         "en": "Use the present after if, even when you talk about the future."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Completa la oración.",
+        "en": "Complete the sentence."
+       },
+       "options": [
+        "If the government invests more in public transport, fewer people would drive.",
+        "If the government invested more in public transport, fewer people would drive.",
+        "If the government will invest more in public transport, fewer people would drive."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Con would en el resultado, la parte del if va en pasado (second conditional).",
+        "en": "With would in the result, the if-clause takes the past (second conditional)."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: Unless we ___ action now, the problem will get worse.",
+        "en": "Complete: Unless we ___ action now, the problem will get worse."
+       },
+       "options": [
+        "take",
+        "will take",
+        "took"
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Unless funciona como if: presente para hablar del futuro.",
+        "en": "Unless works like if: present tense for the future."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g-passive",
+     "title": {
+      "es": "La voz pasiva",
+      "en": "The passive voice"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "La voz pasiva pone el foco en la acción y no en quién la hace. Es esencial para describir procesos y mapas en Writing Task 1, y da un tono académico en Task 2.",
+       "en": "The passive puts the focus on the action, not on who does it. It is essential for describing processes and maps in Writing Task 1, and it gives Task 2 an academic tone."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Tiempo",
+         "Estructura",
+         "Ejemplo"
+        ],
+        "en": [
+         "Tense",
+         "Form",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "Present simple",
+         "am / is / are + participle",
+         "The leaves are dried in the sun."
+        ],
+        [
+         "Past simple",
+         "was / were + participle",
+         "A new hospital was built in 2015."
+        ],
+        [
+         "Present perfect",
+         "has / have been + participle",
+         "Several measures have been introduced."
+        ],
+        [
+         "Modals",
+         "can / should / must be + participle",
+         "This problem should be addressed by governments."
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Procesos en Task 1",
+        "en": "Processes in Task 1"
+       },
+       "es": "Combina la pasiva con palabras de secuencia: «First, the beans are collected. Next, they are washed. After that, they are roasted. Finally, they are packaged and sold.»",
+       "en": "Combine the passive with sequencing words: 'First, the beans are collected. Next, they are washed. After that, they are roasted. Finally, they are packaged and sold.'"
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "It is widely believed that technology improves education.",
+         "es": "Se cree ampliamente que la tecnología mejora la educación."
+        },
+        {
+         "en": "The trees were replaced by a car park.",
+         "es": "Los árboles fueron reemplazados por un estacionamiento."
+        }
+       ]
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "The rubbish is collect every week.",
+         "right": "The rubbish is collected every week.",
+         "es": "La pasiva necesita el participio (-ed o irregular).",
+         "en": "The passive needs the past participle (-ed or irregular)."
+        },
+        {
+         "wrong": "Was built a new bridge in 2019.",
+         "right": "A new bridge was built in 2019.",
+         "es": "En español decimos «se construyó un puente», pero en inglés el sujeto va antes del verbo.",
+         "en": "English puts the subject before the verb, even though Spanish says 'se construyó un puente'."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Completa: In the process, the grapes ___ by hand.",
+        "en": "Complete: In the process, the grapes ___ by hand."
+       },
+       "options": [
+        "pick",
+        "are picked",
+        "are picking"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Las uvas no hacen la acción: pasiva (are + participio).",
+        "en": "The grapes don't do the action: passive (are + participle)."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: A new airport ___ in 2019.",
+        "en": "Complete: A new airport ___ in 2019."
+       },
+       "options": [
+        "was opened",
+        "has opened",
+        "opened by"
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Año terminado + pasiva: was + participio.",
+        "en": "Finished year + passive: was + participle."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g-comparing",
+     "title": {
+      "es": "Comparar y describir datos",
+      "en": "Comparing and describing data"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Writing Task 1 se califica, en gran parte, por qué tan bien comparas. Domina tres herramientas: comparativos, proporciones y palabras que indican cuánto cambia algo.",
+       "en": "Writing Task 1 is largely marked on how well you compare. Master three tools: comparatives, proportions and words that show how much something changes."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Estructura",
+         "Ejemplo"
+        ],
+        "en": [
+         "Structure",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "comparative + than",
+         "Wind generated more electricity than coal in 2025."
+        ],
+        [
+         "the + superlative",
+         "Finland had the highest consumption."
+        ],
+        [
+         "twice / three times as ... as",
+         "Finland consumed almost twice as much coffee as Canada."
+        ],
+        [
+         "similar to / the same as",
+         "The figure for Brazil was similar to that for Canada."
+        ],
+        [
+         "slightly / considerably / significantly / far + comparative",
+         "Prices were considerably higher in Japan."
+        ],
+        [
+         "that of / those of",
+         "The price in Japan was higher than that in Mexico."
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Contables e incontables",
+        "en": "Countable and uncountable"
+       },
+       "es": "More y fewer van con contables (fewer people). More y less van con incontables (less electricity). Decir «less people» es un error muy común en el examen.",
+       "en": "More and fewer go with countable nouns (fewer people). More and less go with uncountable nouns (less electricity). 'Less people' is a very common exam mistake."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "The price was more higher in Japan.",
+         "right": "The price was much higher in Japan.",
+         "es": "No combines more con -er. Para reforzar usa much, far o considerably.",
+         "en": "Don't combine more with -er. To intensify, use much, far or considerably."
+        },
+        {
+         "wrong": "Finland consumed the double of Canada.",
+         "right": "Finland consumed twice as much as Canada.",
+         "es": "«El doble de» se dice twice as much / many as.",
+         "en": "'Double' as a comparison is twice as much / many as."
+        },
+        {
+         "wrong": "Japan had the most high price.",
+         "right": "Japan had the highest price.",
+         "es": "Los adjetivos cortos forman el superlativo con -est.",
+         "en": "Short adjectives form the superlative with -est."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Completa: Finland consumed about seven times ___ coffee as Mexico.",
+        "en": "Complete: Finland consumed about seven times ___ coffee as Mexico."
+       },
+       "options": [
+        "more",
+        "as much",
+        "as many"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Coffee es incontable: as much ... as.",
+        "en": "Coffee is uncountable: as much ... as."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: There were ___ visitors in 2020 than in 2019.",
+        "en": "Complete: There were ___ visitors in 2020 than in 2019."
+       },
+       "options": [
+        "less",
+        "fewer",
+        "lower"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Visitors es contable: fewer.",
+        "en": "Visitors is countable: fewer."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g-spanish",
+     "title": {
+      "es": "Errores típicos de hispanohablantes",
+      "en": "Typical mistakes of Spanish speakers"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Estos errores vienen de traducir directamente del español. Los examinadores los notan de inmediato y bajan tu calificación de gramática o de vocabulario.",
+       "en": "These mistakes come from translating directly from Spanish. Examiners notice them right away, and they lower your grammar or vocabulary score."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "Is important to study.",
+         "right": "It is important to study.",
+         "es": "En inglés siempre necesitas un sujeto: usa it o there.",
+         "en": "English always needs a subject: use it or there."
+        },
+        {
+         "wrong": "There is many problems.",
+         "right": "There are many problems.",
+         "es": "There is + singular, there are + plural.",
+         "en": "There is + singular, there are + plural."
+        },
+        {
+         "wrong": "The people is happy.",
+         "right": "People are happy.",
+         "es": "People es plural, y no lleva the cuando hablas en general.",
+         "en": "People is plural and takes no 'the' when you speak in general."
+        },
+        {
+         "wrong": "I am agree.",
+         "right": "I agree.",
+         "es": "Agree ya es un verbo; no lleva am.",
+         "en": "Agree is already a verb; it takes no am."
+        },
+        {
+         "wrong": "I need some informations.",
+         "right": "I need some information.",
+         "es": "Information, advice, furniture y equipment son incontables: no llevan -s.",
+         "en": "Information, advice, furniture and equipment are uncountable: no -s."
+        },
+        {
+         "wrong": "It depends of the person.",
+         "right": "It depends on the person.",
+         "es": "Las preposiciones cambian: depend on, interested in, married to.",
+         "en": "Prepositions change: depend on, interested in, married to."
+        },
+        {
+         "wrong": "Actually, unemployment is high.",
+         "right": "Currently, unemployment is high.",
+         "es": "Actually significa «en realidad». «Actualmente» es currently o nowadays.",
+         "en": "Actually means 'in fact'. For the present time, use currently or nowadays."
+        },
+        {
+         "wrong": "I have 30 years.",
+         "right": "I am 30 years old.",
+         "es": "La edad va con be.",
+         "en": "Age goes with be."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Falsos amigos",
+        "en": "False friends"
+       },
+       "es": "Actually ≠ actualmente · assist ≠ asistir (attend) · carpet ≠ carpeta (folder) · sensible ≠ sensible (sensitive) · embarrassed ≠ embarazada (pregnant) · library ≠ librería (bookshop).",
+       "en": "These look like Spanish words but mean something else: actually (in fact), assist (help), carpet (floor covering), sensible (reasonable), embarrassed (ashamed), library (a place to borrow books)."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which is correct?"
+       },
+       "options": [
+        "Is necessary to invest more.",
+        "It is necessary to invest more.",
+        "Is it necessary invest more."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "La oración necesita sujeto: it.",
+        "en": "The sentence needs a subject: it."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: I need some ___ about the course.",
+        "en": "Complete: I need some ___ about the course."
+       },
+       "options": [
+        "informations",
+        "information",
+        "an information"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Information es incontable.",
+        "en": "Information is uncountable."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "skill": "listening",
+   "title": {
+    "es": "Listening",
+    "en": "Listening"
+   },
+   "desc": {
+    "es": "Las 4 partes, cómo anticipar respuestas y cómo no caer en los distractores.",
+    "en": "The 4 parts, how to predict answers and how to avoid distractors."
+   },
+   "lessons": [
+    {
+     "id": "l-how",
+     "title": {
+      "es": "Cómo funciona Listening",
+      "en": "How Listening works"
+     },
+     "minutes": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Escuchas 4 grabaciones una sola vez y respondes 40 preguntas en unos 30 minutos. En papel tienes 10 minutos extra para pasar tus respuestas; en computadora, 2 minutos para revisarlas.",
+       "en": "You hear 4 recordings once only and answer 40 questions in about 30 minutes. On paper you get 10 extra minutes to transfer your answers; on computer, 2 minutes to check them."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Parte",
+         "Tipo",
+         "Ejemplo"
+        ],
+        "en": [
+         "Part",
+         "Type",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "1",
+         {
+          "es": "Conversación cotidiana",
+          "en": "Everyday conversation"
+         },
+         {
+          "es": "Reservar un servicio, llenar un formulario",
+          "en": "Booking a service, filling in a form"
+         }
+        ],
+        [
+         "2",
+         {
+          "es": "Monólogo cotidiano",
+          "en": "Everyday monologue"
+         },
+         {
+          "es": "Un guía explica un museo",
+          "en": "A guide describes a museum"
+         }
+        ],
+        [
+         "3",
+         {
+          "es": "Conversación académica",
+          "en": "Academic conversation"
+         },
+         {
+          "es": "Estudiantes y un tutor hablan de un proyecto",
+          "en": "Students and a tutor discuss a project"
+         }
+        ],
+        [
+         "4",
+         {
+          "es": "Clase o conferencia",
+          "en": "Lecture"
+         },
+         {
+          "es": "Una clase universitaria",
+          "en": "A university lecture"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Aciertos (de 40)",
+         "Banda aproximada"
+        ],
+        "en": [
+         "Correct (out of 40)",
+         "Approximate band"
+        ]
+       },
+       "rows": [
+        [
+         "30",
+         "7.0"
+        ],
+        [
+         "32",
+         "7.5"
+        ],
+        [
+         "35",
+         "8.0"
+        ]
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuántas veces escuchas cada grabación?",
+        "en": "How many times do you hear each recording?"
+       },
+       "options": [
+        {
+         "es": "Una",
+         "en": "Once"
+        },
+        {
+         "es": "Dos",
+         "en": "Twice"
+        }
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Solo una vez: por eso hay que anticipar.",
+        "en": "Only once: that is why you must predict."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Qué parte es una clase académica?",
+        "en": "Which part is an academic lecture?"
+       },
+       "options": [
+        "Part 1",
+        "Part 2",
+        "Part 4"
+       ],
+       "answer": 2,
+       "why": {
+        "es": "Part 4 es un monólogo académico.",
+        "en": "Part 4 is an academic monologue."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l-predict",
+     "title": {
+      "es": "Anticipar las respuestas",
+      "en": "Predicting answers"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Antes de cada parte tienes unos segundos para leer las preguntas. Úsalos para subrayar palabras clave y adivinar qué tipo de palabra falta.",
+       "en": "Before each part you get some time to read the questions. Use it to underline key words and guess what type of word is missing."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Pregunta",
+         "Qué anticipar"
+        ],
+        "en": [
+         "Question",
+         "What to predict"
+        ]
+       },
+       "rows": [
+        [
+         "Monthly cost: £ ______",
+         {
+          "es": "Un número",
+          "en": "A number"
+         }
+        ],
+        [
+         "Start date: ______ January",
+         {
+          "es": "Un día (número u ordinal)",
+          "en": "A day (number or ordinal)"
+         }
+        ],
+        [
+         "Bike will be left in the ______",
+         {
+          "es": "Un lugar (sustantivo)",
+          "en": "A place (noun)"
+         }
+        ],
+        [
+         "Many dock workers lost their ______",
+         {
+          "es": "Un sustantivo plural",
+          "en": "A plural noun"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Piensa en sinónimos",
+        "en": "Think of synonyms"
+       },
+       "es": "El audio casi nunca usa las palabras de la pregunta. Si la pregunta dice «cost», puedes oír «price», «fee» o «it comes to».",
+       "en": "The recording rarely uses the question's words. If the question says 'cost', you may hear 'price', 'fee' or 'it comes to'."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Para «Bike will be left in the ______», ¿qué tipo de palabra esperas?",
+        "en": "For 'Bike will be left in the ______', what type of word do you expect?"
+       },
+       "options": [
+        {
+         "es": "Un número",
+         "en": "A number"
+        },
+        {
+         "es": "Un lugar",
+         "en": "A place"
+        },
+        {
+         "es": "Un verbo",
+         "en": "A verb"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "«in the ...» pide un lugar.",
+        "en": "'in the ...' needs a place."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Qué haces en el tiempo antes de cada parte?",
+        "en": "What do you do in the time before each part?"
+       },
+       "options": [
+        {
+         "es": "Descansar",
+         "en": "Rest"
+        },
+        {
+         "es": "Leer y subrayar palabras clave",
+         "en": "Read and underline key words"
+        },
+        {
+         "es": "Revisar la parte anterior",
+         "en": "Check the previous part"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Anticipar es la clave para escuchar una sola vez.",
+        "en": "Predicting is the key to hearing it only once."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l-distractors",
+     "title": {
+      "es": "Los distractores",
+      "en": "Distractors"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "En el audio a menudo se menciona una respuesta que después se corrige. Si escribes lo primero que oyes, caes en la trampa.",
+       "en": "The recording often mentions an answer that is then corrected. If you write the first thing you hear, you fall into the trap."
+      },
+      {
+       "t": "points",
+       "es": [
+        "Palabras de alerta: actually, sorry, I mean, on second thought, but, however, in fact.",
+        "Cambios de opinión: «I was hoping for the 7th, but let's say the 14th».",
+        "Opciones descartadas: el hablante menciona las tres opciones de una pregunta de opción múltiple, pero solo una es la respuesta."
+       ],
+       "en": [
+        "Warning words: actually, sorry, I mean, on second thought, but, however, in fact.",
+        "Changes of mind: 'I was hoping for the 7th, but let's say the 14th'.",
+        "Rejected options: the speaker mentions all three options of a multiple-choice question, but only one is the answer."
+       ]
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "'Most new members start with a hot desk... — I'd rather not carry everything in every day. — I'd recommend a fixed desk.' → fixed",
+         "note": {
+          "es": "Se menciona hot desk primero, pero la respuesta final es fixed desk.",
+          "en": "Hot desk is mentioned first, but the final answer is fixed desk."
+         }
+        },
+        {
+         "en": "'A fixed desk is normally £290, but for six months or more it comes down to £260.' → 260",
+         "note": {
+          "es": "El primer precio es un distractor; la condición cambia la respuesta.",
+          "en": "The first price is a distractor; the condition changes the answer."
+         }
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Qué palabra suele anunciar una corrección?",
+        "en": "Which word often signals a correction?"
+       },
+       "options": [
+        "actually",
+        "and",
+        "also"
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Actually introduce información que cambia lo anterior.",
+        "en": "Actually introduces information that changes what came before."
+       }
+      },
+      {
+       "q": {
+        "es": "Oyes: «Let's meet on Tuesday... oh no, I'm busy then. Wednesday is better.» ¿Respuesta?",
+        "en": "You hear: 'Let's meet on Tuesday... oh no, I'm busy then. Wednesday is better.' Answer?"
+       },
+       "options": [
+        "Tuesday",
+        "Wednesday"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "La respuesta es la decisión final.",
+        "en": "The answer is the final decision."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l-spelling",
+     "title": {
+      "es": "Ortografía, números y fechas",
+      "en": "Spelling, numbers and dates"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "En Part 1 te deletrean nombres y códigos, y la ortografía cuenta. Practica el alfabeto en inglés: las vocales son las que más confunden a los hispanohablantes.",
+       "en": "In Part 1, names and codes are spelled out, and spelling counts. Practise the English alphabet: the vowels confuse Spanish speakers most."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Letra",
+         "Suena como",
+         "No confundir con"
+        ],
+        "en": [
+         "Letter",
+         "Sounds like",
+         "Don't confuse with"
+        ]
+       },
+       "rows": [
+        [
+         "A",
+         "/eɪ/ (ei)",
+         {
+          "es": "la «e» del español",
+          "en": "Spanish 'e'"
+         }
+        ],
+        [
+         "E",
+         "/iː/ (i)",
+         {
+          "es": "la «i» del español",
+          "en": "Spanish 'i'"
+         }
+        ],
+        [
+         "I",
+         "/aɪ/ (ai)",
+         ""
+        ],
+        [
+         "G / J",
+         "/dʒiː/ (yi) · /dʒeɪ/ (yei)",
+         {
+          "es": "se confunden entre sí",
+          "en": "each other"
+         }
+        ],
+        [
+         "W",
+         "/ˈdʌbəl juː/ (dábol iu)",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "points",
+       "es": [
+        "Double letters: «double S» = SS.",
+        "13 vs 30, 15 vs 50: en 13 (thirTEEN) el acento va al final; en 30 (THIRty), al principio.",
+        "Fechas: 14 January, 14th January o January 14 son válidas.",
+        "Escribe el plural si lo oyes (photos ≠ photo)."
+       ],
+       "en": [
+        "Double letters: 'double S' = SS.",
+        "13 vs 30, 15 vs 50: in 13 (thirTEEN) the stress is at the end; in 30 (THIRty), at the start.",
+        "Dates: 14 January, 14th January or January 14 are all accepted.",
+        "Write the plural if you hear it (photos ≠ photo)."
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Oyes «R-U-I-Z». ¿Cómo se escribe?",
+        "en": "You hear 'R-U-I-Z'. How is it spelled?"
+       },
+       "options": [
+        "Ruis",
+        "Ruiz",
+        "Ruez"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Z se dice /zed/ (británico) o /ziː/ (americano).",
+        "en": "Z is said /zed/ (British) or /ziː/ (American)."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Dónde va el acento en «fifteen»?",
+        "en": "Where is the stress in 'fifteen'?"
+       },
+       "options": [
+        "FIFteen",
+        "fifTEEN"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Los números -teen llevan el acento al final.",
+        "en": "-teen numbers are stressed at the end."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "skill": "reading",
+   "title": {
+    "es": "Reading",
+    "en": "Reading"
+   },
+   "desc": {
+    "es": "Cómo leer rápido, cada tipo de pregunta y cómo administrar los 60 minutos.",
+    "en": "How to read fast, every question type and how to manage the 60 minutes."
+   },
+   "lessons": [
+    {
+     "id": "r-how",
+     "title": {
+      "es": "Cómo funciona Reading",
+      "en": "How Reading works"
+     },
+     "minutes": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Son 3 textos académicos con 40 preguntas en 60 minutos. No hay tiempo extra para pasar respuestas: los 60 minutos lo incluyen todo. Los textos suelen ser más difíciles conforme avanzas.",
+       "en": "There are 3 academic passages with 40 questions in 60 minutes. There is no extra time to transfer answers: the 60 minutes include everything. Passages usually get harder as you go."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Aciertos (de 40)",
+         "Banda aproximada"
+        ],
+        "en": [
+         "Correct (out of 40)",
+         "Approximate band"
+        ]
+       },
+       "rows": [
+        [
+         "30",
+         "7.0"
+        ],
+        [
+         "33",
+         "7.5"
+        ],
+        [
+         "35",
+         "8.0"
+        ],
+        [
+         "37",
+         "8.5"
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Plan de tiempo",
+        "en": "Time plan"
+       },
+       "es": "Unos 17 minutos para el texto 1, 20 para el 2 y 23 para el 3, que es el más difícil. Si una pregunta te atora más de un minuto, márcala y sigue.",
+       "en": "About 17 minutes for passage 1, 20 for passage 2 and 23 for passage 3, the hardest. If a question holds you up for more than a minute, mark it and move on."
+      },
+      {
+       "t": "points",
+       "es": [
+        "Tipos de pregunta: True/False/Not Given, Yes/No/Not Given, matching headings, matching information, completar oraciones, resúmenes y notas, opción múltiple y respuesta corta.",
+        "La ortografía cuenta: una palabra mal escrita es una respuesta incorrecta."
+       ],
+       "en": [
+        "Question types: True/False/Not Given, Yes/No/Not Given, matching headings, matching information, sentence, summary and note completion, multiple choice and short answer.",
+        "Spelling counts: a misspelled word is a wrong answer."
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuánto tiempo extra tienes para pasar respuestas en Reading?",
+        "en": "How much extra time do you get to transfer answers in Reading?"
+       },
+       "options": [
+        {
+         "es": "10 minutos",
+         "en": "10 minutes"
+        },
+        {
+         "es": "Ninguno",
+         "en": "None"
+        },
+        {
+         "es": "5 minutos",
+         "en": "5 minutes"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Los 60 minutos incluyen pasar las respuestas.",
+        "en": "The 60 minutes include transferring answers."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Aproximadamente cuántos aciertos necesitas para banda 7.5?",
+        "en": "Roughly how many correct answers do you need for band 7.5?"
+       },
+       "options": [
+        "25",
+        "33",
+        "39"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Unos 33 de 40 en Academic Reading.",
+        "en": "About 33 out of 40 in Academic Reading."
+       }
+      }
+     ]
+    },
+    {
+     "id": "r-skim",
+     "title": {
+      "es": "Skimming y scanning",
+      "en": "Skimming and scanning"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "No leas todo palabra por palabra. Primero haz skimming (2 a 3 minutos) para entender de qué trata cada párrafo. Después haz scanning: busca palabras específicas de cada pregunta.",
+       "en": "Don't read every word. First skim (2–3 minutes) to understand what each paragraph is about. Then scan: look for the specific words in each question."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Técnica",
+         "Qué buscas",
+         "Cómo"
+        ],
+        "en": [
+         "Technique",
+         "What you look for",
+         "How"
+        ]
+       },
+       "rows": [
+        [
+         "Skimming",
+         {
+          "es": "La idea general",
+          "en": "The general idea"
+         },
+         {
+          "es": "Título, primera oración de cada párrafo, conclusión",
+          "en": "Title, first sentence of each paragraph, conclusion"
+         }
+        ],
+        [
+         "Scanning",
+         {
+          "es": "Un dato concreto",
+          "en": "A specific detail"
+         },
+         {
+          "es": "Busca nombres propios, números, fechas y mayúsculas",
+          "en": "Look for names, numbers, dates and capital letters"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "El orden de las preguntas",
+        "en": "Question order"
+       },
+       "es": "Las preguntas de completar, True/False/Not Given y opción múltiple suelen seguir el orden del texto. Las de matching (headings o información) no: pueden estar en cualquier parte.",
+       "en": "Completion, True/False/Not Given and multiple-choice questions usually follow the order of the text. Matching questions (headings or information) do not: the answers can be anywhere."
+      },
+      {
+       "t": "p",
+       "es": "Las palabras de la pregunta casi nunca aparecen igual en el texto: busca sinónimos. Si la pregunta dice «decline», el texto puede decir «fall» o «drop».",
+       "en": "The question's words rarely appear unchanged in the text: look for synonyms. If the question says 'decline', the text may say 'fall' or 'drop'."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Para qué sirve el skimming?",
+        "en": "What is skimming for?"
+       },
+       "options": [
+        {
+         "es": "Encontrar un número exacto",
+         "en": "Finding an exact number"
+        },
+        {
+         "es": "Entender la idea general rápido",
+         "en": "Getting the general idea quickly"
+        },
+        {
+         "es": "Leer cada palabra",
+         "en": "Reading every word"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "El scanning es para datos concretos.",
+        "en": "Scanning is for specific details."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Qué preguntas NO siguen el orden del texto?",
+        "en": "Which questions do NOT follow the order of the text?"
+       },
+       "options": [
+        "True / False / Not Given",
+        "Matching headings",
+        {
+         "es": "Completar oraciones",
+         "en": "Sentence completion"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "En matching la respuesta puede estar en cualquier párrafo.",
+        "en": "In matching, the answer can be in any paragraph."
+       }
+      }
+     ]
+    },
+    {
+     "id": "r-tfng",
+     "title": {
+      "es": "True / False / Not Given",
+      "en": "True / False / Not Given"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Respuesta",
+         "Significa"
+        ],
+        "en": [
+         "Answer",
+         "Means"
+        ]
+       },
+       "rows": [
+        [
+         "TRUE",
+         {
+          "es": "El texto dice lo mismo, con otras palabras",
+          "en": "The text says the same thing, in other words"
+         }
+        ],
+        [
+         "FALSE",
+         {
+          "es": "El texto dice lo contrario",
+          "en": "The text says the opposite"
+         }
+        ],
+        [
+         "NOT GIVEN",
+         {
+          "es": "El texto no da esa información",
+          "en": "The text gives no information about it"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "es": "Yes / No / Not Given funciona igual, pero sobre las opiniones del autor en lugar de hechos.",
+       "en": "Yes / No / Not Given works the same way, but about the writer's opinions instead of facts."
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "La trampa más común",
+        "en": "The most common trap"
+       },
+       "es": "No uses lo que tú sabes del tema: solo cuenta lo que dice el texto. Fíjate en palabras absolutas como all, always, only o never: un solo detalle puede convertir la oración en FALSE o NOT GIVEN.",
+       "en": "Don't use what you know about the topic: only the text counts. Watch for absolute words such as all, always, only or never: one detail can make a statement FALSE or NOT GIVEN."
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "Text: 'The decline in their numbers, widely reported since the mid-2000s...' — Statement: 'Honeybee numbers started to fall in the mid-2000s.' → NOT GIVEN",
+         "note": {
+          "es": "El texto dice cuándo se empezó a reportar la caída, no cuándo empezó: por eso es NOT GIVEN.",
+          "en": "The text says when the fall started being reported, not when it began: so it is NOT GIVEN."
+         }
+        },
+        {
+         "en": "Text: 'Some studies found that city hives produce more honey, although this varies considerably.' — Statement: 'City hives always produce more honey.' → FALSE",
+         "note": {
+          "es": "«Always» contradice «varies considerably»: FALSE.",
+          "en": "'Always' contradicts 'varies considerably': FALSE."
+         }
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Texto: «Luke Howard, an amateur meteorologist, recorded temperatures in London.» Afirmación: «Howard was a professional scientist.»",
+        "en": "Text: 'Luke Howard, an amateur meteorologist, recorded temperatures in London.' Statement: 'Howard was a professional scientist.'"
+       },
+       "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Amateur es lo contrario de professional.",
+        "en": "Amateur is the opposite of professional."
+       }
+      },
+      {
+       "q": {
+        "es": "Texto: «Los Angeles has coated some streets with a light grey material.» Afirmación: «Los Angeles plans to coat all of its streets.»",
+        "en": "Text: 'Los Angeles has coated some streets with a light grey material.' Statement: 'Los Angeles plans to coat all of its streets.'"
+       },
+       "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+       ],
+       "answer": 2,
+       "why": {
+        "es": "El texto no dice nada sobre planes futuros.",
+        "en": "The text says nothing about future plans."
+       }
+      }
+     ]
+    },
+    {
+     "id": "r-completion",
+     "title": {
+      "es": "Completar oraciones y resúmenes",
+      "en": "Sentence and summary completion"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Lee la instrucción con cuidado: «NO MORE THAN TWO WORDS» significa que tres palabras es una respuesta incorrecta, aunque el contenido sea correcto.",
+       "en": "Read the instruction carefully: 'NO MORE THAN TWO WORDS' means three words is a wrong answer, even if the content is right."
+      },
+      {
+       "t": "points",
+       "es": [
+        "Las palabras deben salir del texto, sin cambiarlas.",
+        "La respuesta debe encajar gramaticalmente: si antes dice «a», va un sustantivo singular.",
+        "Una palabra con guion (well-known) cuenta como una.",
+        "Revisa singular y plural, y la ortografía exacta."
+       ],
+       "en": [
+        "The words must come from the text, unchanged.",
+        "The answer must fit grammatically: after 'a' comes a singular noun.",
+        "A hyphenated word (well-known) counts as one.",
+        "Check singular and plural, and exact spelling."
+       ]
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "Many solitary bees nest in the ground or in ______. → hollow stems",
+         "es": "Muchas abejas solitarias anidan en el suelo o en ______. → tallos huecos (dos palabras del texto)"
+        }
+       ]
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "in hollow plant stems (3 words)",
+         "right": "hollow stems",
+         "es": "Respeta el límite de palabras.",
+         "en": "Respect the word limit."
+        },
+        {
+         "wrong": "greenwash",
+         "right": "greenwashing",
+         "es": "Copia la palabra exactamente como aparece.",
+         "en": "Copy the word exactly as it appears."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "La instrucción dice «ONE WORD ONLY». ¿Cuál respuesta es válida?",
+        "en": "The instruction says 'ONE WORD ONLY'. Which answer is valid?"
+       },
+       "options": [
+        "the orders",
+        "orders",
+        "customer orders"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Una sola palabra.",
+        "en": "One word only."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: «Some cities require new hives to be ______.» (del texto: «...that new hives be registered»)",
+        "en": "Complete: 'Some cities require new hives to be ______.' (text: '...that new hives be registered')"
+       },
+       "options": [
+        "register",
+        "registered",
+        "registration"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Después de «to be» va el participio.",
+        "en": "After 'to be' comes the past participle."
+       }
+      }
+     ]
+    },
+    {
+     "id": "r-matching",
+     "title": {
+      "es": "Matching headings e información",
+      "en": "Matching headings and information"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Matching headings pide la idea principal de cada párrafo. Matching information pide en qué párrafo está un detalle concreto. Son habilidades distintas.",
+       "en": "Matching headings asks for the main idea of each paragraph. Matching information asks which paragraph contains a specific detail. They are different skills."
+      },
+      {
+       "t": "points",
+       "es": [
+        "Headings: lee la primera y la última oración del párrafo y resume la idea en tus palabras antes de mirar la lista.",
+        "No elijas un heading solo porque repite una palabra del párrafo: suele ser una trampa.",
+        "Information: una letra puede usarse más de una vez, y algunos párrafos pueden no usarse.",
+        "Busca el tipo de información: un ejemplo, una comparación, una razón, un nombre."
+       ],
+       "en": [
+        "Headings: read the first and last sentence of the paragraph and sum up the idea in your own words before looking at the list.",
+        "Don't choose a heading just because it repeats a word from the paragraph: that is often a trap.",
+        "Information: a letter can be used more than once, and some paragraphs may not be used.",
+        "Look for the type of information: an example, a comparison, a reason, a name."
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Empieza por lo fácil",
+        "en": "Start with the easy ones"
+       },
+       "es": "Resuelve primero los párrafos cuyo heading es obvio y tacha esos headings: la lista se hace más corta para los difíciles.",
+       "en": "Do the paragraphs with obvious headings first and cross those headings off: the list gets shorter for the hard ones."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Un heading debe coincidir con...",
+        "en": "A heading should match..."
+       },
+       "options": [
+        {
+         "es": "Una palabra repetida",
+         "en": "A repeated word"
+        },
+        {
+         "es": "La idea principal del párrafo",
+         "en": "The paragraph's main idea"
+        },
+        {
+         "es": "El primer número",
+         "en": "The first number"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "La palabra repetida suele ser una trampa.",
+        "en": "The repeated word is often a trap."
+       }
+      },
+      {
+       "q": {
+        "es": "En matching information, ¿puedes usar la misma letra dos veces?",
+        "en": "In matching information, can you use the same letter twice?"
+       },
+       "options": [
+        {
+         "es": "Sí, si la instrucción lo permite",
+         "en": "Yes, if the instructions allow it"
+        },
+        {
+         "es": "Nunca",
+         "en": "Never"
+        }
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Lee la instrucción: suele decir «You may use any letter more than once».",
+        "en": "Read the instructions: they often say 'You may use any letter more than once'."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "skill": "writing",
+   "title": {
+    "es": "Writing",
+    "en": "Writing"
+   },
+   "desc": {
+    "es": "Cómo se califica, la estructura de Task 1 y Task 2, y el lenguaje que necesitas.",
+    "en": "How it is marked, how to structure Task 1 and Task 2, and the language you need."
+   },
+   "lessons": [
+    {
+     "id": "w-how",
+     "title": {
+      "es": "Cómo funciona Writing",
+      "en": "How Writing works"
+     },
+     "minutes": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Tienes 60 minutos para dos tareas. En Task 1 describes un visual (gráfica, tabla, mapa o proceso) en al menos 150 palabras. En Task 2 escribes un ensayo de al menos 250 palabras. Task 2 vale el doble que Task 1, así que dale unos 40 minutos.",
+       "en": "You have 60 minutes for two tasks. In Task 1 you describe a visual (chart, table, map or process) in at least 150 words. In Task 2 you write an essay of at least 250 words. Task 2 is worth twice as much as Task 1, so give it about 40 minutes."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Criterio (25 % cada uno)",
+         "Qué califica",
+         "Lo que busca la banda 7"
+        ],
+        "en": [
+         "Criterion (25% each)",
+         "What it marks",
+         "What band 7 looks for"
+        ]
+       },
+       "rows": [
+        [
+         "Task Achievement / Response",
+         {
+          "es": "Responder todo lo que pide la pregunta",
+          "en": "Answering everything the task asks"
+         },
+         {
+          "es": "Overview claro (Task 1); postura clara y desarrollada (Task 2)",
+          "en": "A clear overview (Task 1); a clear, developed position (Task 2)"
+         }
+        ],
+        [
+         "Coherence & Cohesion",
+         {
+          "es": "Organización y conectores",
+          "en": "Organisation and linking"
+         },
+         {
+          "es": "Párrafos lógicos y conectores variados, sin abusar",
+          "en": "Logical paragraphs and varied linkers, not overused"
+         }
+        ],
+        [
+         "Lexical Resource",
+         {
+          "es": "Vocabulario",
+          "en": "Vocabulary"
+         },
+         {
+          "es": "Palabras menos comunes usadas con precisión, pocas repeticiones",
+          "en": "Less common words used precisely, little repetition"
+         }
+        ],
+        [
+         "Grammatical Range & Accuracy",
+         {
+          "es": "Gramática",
+          "en": "Grammar"
+         },
+         {
+          "es": "Variedad de estructuras complejas; la mayoría de oraciones sin errores",
+          "en": "A variety of complex structures; most sentences error-free"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Lo que te quita puntos",
+        "en": "What costs you marks"
+       },
+       "es": "Escribir menos del mínimo de palabras, copiar frases de la pregunta en lugar de parafrasear, escribir en viñetas en lugar de párrafos y no responder todas las partes de la pregunta.",
+       "en": "Writing under the word minimum, copying phrases from the question instead of paraphrasing, writing bullet points instead of paragraphs, and not answering every part of the question."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Qué tarea vale más?",
+        "en": "Which task is worth more?"
+       },
+       "options": [
+        "Task 1",
+        "Task 2",
+        {
+         "es": "Las dos igual",
+         "en": "Both the same"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Task 2 vale el doble que Task 1.",
+        "en": "Task 2 is worth twice as much as Task 1."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Cuál es el mínimo de palabras en Task 1?",
+        "en": "What is the minimum for Task 1?"
+       },
+       "options": [
+        "100",
+        "150",
+        "250"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Task 1: 150 palabras. Task 2: 250.",
+        "en": "Task 1: 150 words. Task 2: 250."
+       }
+      }
+     ]
+    },
+    {
+     "id": "w-t1-structure",
+     "title": {
+      "es": "Task 1: la estructura de 4 párrafos",
+      "en": "Task 1: the 4-paragraph structure"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Una estructura fija te ahorra tiempo y asegura que cubras lo que el examinador busca. No escribas conclusión ni opiniones: Task 1 es un reporte objetivo.",
+       "en": "A fixed structure saves time and makes sure you cover what the examiner looks for. Don't write a conclusion or opinions: Task 1 is an objective report."
+      },
+      {
+       "t": "template",
+       "title": {
+        "es": "Plantilla",
+        "en": "Template"
+       },
+       "lines": [
+        "1. Introduction: The [chart / table] compares [what] in [where] between [year] and [year].",
+        "2. Overview: Overall, it is clear that [main trend 1], while [main trend 2].",
+        "3. Body 1: [first group of related figures, with comparisons].",
+        "4. Body 2: [second group of related figures, with comparisons]."
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "El overview es el párrafo más importante",
+        "en": "The overview is the most important paragraph"
+       },
+       "es": "Resume en 1 o 2 oraciones las tendencias principales, sin números detallados. Sin overview es muy difícil pasar de banda 5 en Task Achievement.",
+       "en": "Summarise the main trends in 1 or 2 sentences, without detailed figures. Without an overview it is very hard to score above band 5 in Task Achievement."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "En la pregunta",
+         "Parafrasea así"
+        ],
+        "en": [
+         "In the question",
+         "Paraphrase it as"
+        ]
+       },
+       "rows": [
+        [
+         "shows",
+         "illustrates / compares / gives information about"
+        ],
+        [
+         "the number of visitors",
+         "how many people visited"
+        ],
+        [
+         "between 2000 and 2025",
+         "over a 25-year period from 2000"
+        ],
+        [
+         "in three countries",
+         "in Finland, Canada and Brazil"
+        ]
+       ]
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "The line graph compares the amount of electricity produced from coal, wind and solar power in Country X over the 25 years from 2000.",
+         "es": "La gráfica de líneas compara la cantidad de electricidad producida con carbón, viento y energía solar en el País X durante los 25 años a partir de 2000."
+        },
+        {
+         "en": "Overall, coal-fired generation declined steadily after 2005, while electricity from both renewable sources rose sharply.",
+         "es": "En general, la generación con carbón disminuyó de forma constante después de 2005, mientras que la electricidad de ambas fuentes renovables aumentó marcadamente."
+        }
+       ]
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "In conclusion, I think renewable energy is better.",
+         "right": "Overall, renewable sources grew while coal declined.",
+         "es": "En Task 1 no hay opinión: termina con datos, no con lo que piensas.",
+         "en": "Task 1 has no opinions: describe the data, not what you think."
+        },
+        {
+         "wrong": "The graph shows the electricity.",
+         "right": "The graph compares the amount of electricity generated from three sources.",
+         "es": "Una introducción vaga no dice qué se compara.",
+         "en": "A vague introduction doesn't say what is being compared."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Qué debe incluir el overview?",
+        "en": "What must the overview include?"
+       },
+       "options": [
+        {
+         "es": "Todos los números",
+         "en": "Every number"
+        },
+        {
+         "es": "Las tendencias principales",
+         "en": "The main trends"
+        },
+        {
+         "es": "Tu opinión",
+         "en": "Your opinion"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "El overview resume lo principal, sin detalles.",
+        "en": "The overview summarises the main points, without details."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Cuál es una buena paráfrasis de «The chart shows the number of visitors»?",
+        "en": "Which is a good paraphrase of 'The chart shows the number of visitors'?"
+       },
+       "options": [
+        "The chart shows the number of visitors.",
+        "The chart illustrates how many people visited.",
+        "The chart is about visitors."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Cambia el verbo y la estructura sin cambiar el significado.",
+        "en": "It changes the verb and the structure without changing the meaning."
+       }
+      }
+     ]
+    },
+    {
+     "id": "w-t1-trends",
+     "title": {
+      "es": "Task 1: el lenguaje de las tendencias",
+      "en": "Task 1: the language of trends"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Para describir cambios necesitas verbos, adverbios y preposiciones precisos. Alterna entre verbo + adverbio y adjetivo + sustantivo para no repetirte.",
+       "en": "To describe change you need precise verbs, adverbs and prepositions. Switch between verb + adverb and adjective + noun so you don't repeat yourself."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Movimiento",
+         "Verbos",
+         "Sustantivos"
+        ],
+        "en": [
+         "Movement",
+         "Verbs",
+         "Nouns"
+        ]
+       },
+       "rows": [
+        [
+         {
+          "es": "Sube",
+          "en": "Up"
+         },
+         "rise, increase, grow, climb, surge",
+         "a rise, an increase, growth"
+        ],
+        [
+         {
+          "es": "Baja",
+          "en": "Down"
+         },
+         "fall, decrease, decline, drop, plummet",
+         "a fall, a decrease, a decline"
+        ],
+        [
+         {
+          "es": "Estable",
+          "en": "Stable"
+         },
+         "remain stable, level off, plateau",
+         "a plateau"
+        ],
+        [
+         {
+          "es": "Sube y baja",
+          "en": "Up and down"
+         },
+         "fluctuate",
+         "a fluctuation"
+        ],
+        [
+         {
+          "es": "Punto más alto / bajo",
+          "en": "Highest / lowest"
+         },
+         "peak at, reach a high of / hit a low of",
+         "a peak, a low"
+        ]
+       ]
+      },
+      {
+       "t": "points",
+       "es": [
+        "Grado del cambio: slightly → gradually / steadily → significantly → sharply / dramatically.",
+        "Verbo + adverbio: Sales rose sharply. → Adjetivo + sustantivo: There was a sharp rise in sales."
+       ],
+       "en": [
+        "Degree of change: slightly → gradually / steadily → significantly → sharply / dramatically.",
+        "Verb + adverb: Sales rose sharply. → Adjective + noun: There was a sharp rise in sales."
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Preposiciones que cambian el significado",
+        "en": "Prepositions that change the meaning"
+       },
+       "es": "rose to 40% (llegó a 40 %) · rose by 10% (aumentó 10 puntos) · from 20% to 40% · a rise of 10% · remained stable at 40% · peaked at 128.",
+       "en": "rose to 40% (reached 40%) · rose by 10% (increased by 10 points) · from 20% to 40% · a rise of 10% · remained stable at 40% · peaked at 128."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "Sales increased of 10%.",
+         "right": "Sales increased by 10%.",
+         "es": "La cantidad del cambio va con by.",
+         "en": "The amount of change takes by."
+        },
+        {
+         "wrong": "Production raised to 50%.",
+         "right": "Production rose to 50%.",
+         "es": "Raise necesita un objeto (raise prices); sin objeto usa rise.",
+         "en": "Raise needs an object (raise prices); without one, use rise."
+        },
+        {
+         "wrong": "There was a decrease of coal output.",
+         "right": "There was a decrease in coal output.",
+         "es": "Después de rise / fall / decrease como sustantivo va in + lo que cambió.",
+         "en": "After rise / fall / decrease as a noun, use in + what changed."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Completa: Wind generation rose ___ 5 TWh ___ 88 TWh.",
+        "en": "Complete: Wind generation rose ___ 5 TWh ___ 88 TWh."
+       },
+       "options": [
+        "from / to",
+        "of / until",
+        "since / to"
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Rango completo: from ... to ...",
+        "en": "A full range: from ... to ..."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which is correct?"
+       },
+       "options": [
+        "Coal output decreased dramatic.",
+        "Coal output decreased dramatically.",
+        "Coal output was decrease dramatically."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Un verbo se modifica con adverbio (-ly).",
+        "en": "A verb is modified by an adverb (-ly)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "w-t2-types",
+     "title": {
+      "es": "Task 2: tipos de pregunta y estructura",
+      "en": "Task 2: question types and structure"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Antes de escribir, identifica el tipo de pregunta: cada uno pide algo distinto. Responder a medias es la causa más común de una banda baja en Task Response.",
+       "en": "Before you write, identify the question type: each one asks for something different. Answering only part of it is the most common reason for a low Task Response score."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Tipo",
+         "Cómo reconocerlo",
+         "Qué hacer"
+        ],
+        "en": [
+         "Type",
+         "How to spot it",
+         "What to do"
+        ]
+       },
+       "rows": [
+        [
+         "Opinion",
+         "To what extent do you agree or disagree?",
+         {
+          "es": "Postura clara desde la introducción, sostenida hasta el final",
+          "en": "A clear position from the introduction, kept to the end"
+         }
+        ],
+        [
+         "Discussion",
+         "Discuss both views and give your own opinion.",
+         {
+          "es": "Un párrafo por cada punto de vista, más tu opinión",
+          "en": "One paragraph per view, plus your opinion"
+         }
+        ],
+        [
+         "Advantages / disadvantages",
+         "Do the advantages outweigh the disadvantages?",
+         {
+          "es": "Ambos lados y decide cuál pesa más",
+          "en": "Both sides, then decide which outweighs"
+         }
+        ],
+        [
+         "Problem / solution",
+         "What problems does this cause, and what can be done?",
+         {
+          "es": "Un párrafo de problemas y uno de soluciones",
+          "en": "One paragraph of problems, one of solutions"
+         }
+        ],
+        [
+         "Two-part question",
+         {
+          "es": "Dos preguntas directas",
+          "en": "Two direct questions"
+         },
+         {
+          "es": "Responde las dos, una por párrafo",
+          "en": "Answer both, one per paragraph"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "template",
+       "title": {
+        "es": "Estructura de 4 o 5 párrafos",
+        "en": "4 or 5-paragraph structure"
+       },
+       "lines": [
+        "Introduction: paraphrase the topic + your position (thesis).",
+        "Body 1: topic sentence → explanation → example → link back.",
+        "Body 2: topic sentence → explanation → example → link back.",
+        "(Body 3: optional, for a third idea or the other view.)",
+        "Conclusion: restate your position and the main reasons. No new ideas."
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "PEEL para cada párrafo",
+        "en": "PEEL for every paragraph"
+       },
+       "es": "Point (la idea principal), Explain (por qué es así), Example (un caso concreto), Link (cómo responde la pregunta).",
+       "en": "Point (the main idea), Explain (why it is true), Example (a concrete case), Link (how it answers the question)."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "«Discuss both views and give your own opinion» pide...",
+        "en": "'Discuss both views and give your own opinion' requires..."
+       },
+       "options": [
+        {
+         "es": "Solo tu opinión",
+         "en": "Only your opinion"
+        },
+        {
+         "es": "Los dos puntos de vista y tu opinión",
+         "en": "Both views and your opinion"
+        },
+        {
+         "es": "Solo los dos puntos de vista",
+         "en": "Only the two views"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Si falta una de las tres cosas, bajas en Task Response.",
+        "en": "Leaving out any of the three lowers Task Response."
+       }
+      },
+      {
+       "q": {
+        "es": "Un párrafo de desarrollo debe empezar con...",
+        "en": "A body paragraph should start with..."
+       },
+       "options": [
+        {
+         "es": "Un ejemplo",
+         "en": "An example"
+        },
+        {
+         "es": "Una oración que diga la idea principal",
+         "en": "A clear topic sentence"
+        },
+        {
+         "es": "Una pregunta",
+         "en": "A question"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "La topic sentence le dice al lector de qué trata el párrafo.",
+        "en": "The topic sentence tells the reader what the paragraph is about."
+       }
+      }
+     ]
+    },
+    {
+     "id": "w-t2-intro",
+     "title": {
+      "es": "Task 2: introducción, desarrollo y conclusión",
+      "en": "Task 2: introductions, body paragraphs and conclusions"
+     },
+     "minutes": 10,
+     "blocks": [
+      {
+       "t": "template",
+       "title": {
+        "es": "Introducción",
+        "en": "Introduction"
+       },
+       "lines": [
+        "It is often argued that [paraphrase of the topic].",
+        "While [concession: the other side has a point], I believe [your position] because [reason 1] and [reason 2]."
+       ]
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "The shift towards remote work has prompted debate about whether working from home benefits everyone involved. While I accept that it offers significant advantages, I do not believe it is better for every employee or every employer.",
+         "es": "El cambio hacia el trabajo remoto ha generado debate sobre si trabajar desde casa beneficia a todos los involucrados. Aunque acepto que ofrece ventajas importantes, no creo que sea mejor para todos los empleados ni para todos los empleadores."
+        }
+       ]
+      },
+      {
+       "t": "template",
+       "title": {
+        "es": "Párrafo de desarrollo",
+        "en": "Body paragraph"
+       },
+       "lines": [
+        "One major reason why [position] is that [point].",
+        "This is because [explanation].",
+        "For example, [specific example].",
+        "As a result, [link back to the question]."
+       ]
+      },
+      {
+       "t": "template",
+       "title": {
+        "es": "Conclusión",
+        "en": "Conclusion"
+       },
+       "lines": [
+        "In conclusion, although [concession], I firmly believe that [position], since [summary of reasons]."
+       ]
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "Nowadays, technology is very important in our lives.",
+         "right": "Many businesses now use AI to perform tasks that people once did.",
+         "es": "Evita frases genéricas que podrían iniciar cualquier ensayo: ve directo al tema de la pregunta.",
+         "en": "Avoid generic openers that could start any essay: go straight to the question's topic."
+        },
+        {
+         "wrong": "In conclusion, another problem is pollution.",
+         "right": "In conclusion, ... (only ideas you already developed)",
+         "es": "La conclusión no introduce ideas nuevas.",
+         "en": "The conclusion introduces no new ideas."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuál es la mejor tesis para «Working from home is better for employees and employers. To what extent do you agree?»",
+        "en": "Which is the best thesis for 'Working from home is better for employees and employers. To what extent do you agree?'"
+       },
+       "options": [
+        "Working from home is a topic that many people talk about.",
+        "While remote work offers clear benefits, I do not believe it suits every employee or employer.",
+        "In this essay I will talk about working from home."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Da una postura clara y matizada que responde la pregunta.",
+        "en": "It gives a clear, balanced position that answers the question."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Qué NO debe hacer una conclusión?",
+        "en": "What should a conclusion NOT do?"
+       },
+       "options": [
+        {
+         "es": "Repetir tu postura",
+         "en": "Restate your position"
+        },
+        {
+         "es": "Presentar un argumento nuevo",
+         "en": "Introduce a new argument"
+        },
+        {
+         "es": "Resumir tus razones",
+         "en": "Summarise your reasons"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Las ideas nuevas van en los párrafos de desarrollo.",
+        "en": "New ideas belong in the body paragraphs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "skill": "speaking",
+   "title": {
+    "es": "Speaking",
+    "en": "Speaking"
+   },
+   "desc": {
+    "es": "Las 3 partes de la entrevista, fórmulas para responder y pronunciación para hispanohablantes.",
+    "en": "The 3 parts of the interview, answer formulas and pronunciation for Spanish speakers."
+   },
+   "lessons": [
+    {
+     "id": "s-how",
+     "title": {
+      "es": "Cómo funciona Speaking",
+      "en": "How Speaking works"
+     },
+     "minutes": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Es una conversación grabada de 11 a 14 minutos con un examinador, en tres partes. No hay respuestas correctas: califican cómo hablas, no tus ideas.",
+       "en": "It is a recorded 11–14 minute conversation with an examiner, in three parts. There are no right answers: you are marked on how you speak, not on your ideas."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Parte",
+         "Duración",
+         "Qué pasa"
+        ],
+        "en": [
+         "Part",
+         "Length",
+         "What happens"
+        ]
+       },
+       "rows": [
+        [
+         "Part 1",
+         "4–5 min",
+         {
+          "es": "Preguntas sobre ti: trabajo, estudios, ciudad, gustos",
+          "en": "Questions about you: work, studies, hometown, likes"
+         }
+        ],
+        [
+         "Part 2",
+         "3–4 min",
+         {
+          "es": "Una tarjeta con un tema: 1 minuto para preparar y hablas de 1 a 2 minutos",
+          "en": "A topic card: 1 minute to prepare, then you speak for 1–2 minutes"
+         }
+        ],
+        [
+         "Part 3",
+         "4–5 min",
+         {
+          "es": "Discusión más abstracta sobre el tema de Part 2",
+          "en": "A more abstract discussion linked to Part 2"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "points",
+       "es": [
+        "Fluency & Coherence: hablar sin pausas largas y con ideas conectadas.",
+        "Lexical Resource: vocabulario variado y preciso.",
+        "Grammatical Range & Accuracy: estructuras variadas y correctas.",
+        "Pronunciation: qué tan fácil es entenderte (no necesitas acento nativo)."
+       ],
+       "en": [
+        "Fluency & Coherence: speaking without long pauses, with connected ideas.",
+        "Lexical Resource: varied, precise vocabulary.",
+        "Grammatical Range & Accuracy: varied, accurate structures.",
+        "Pronunciation: how easy you are to understand (you don't need a native accent)."
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuánto tiempo tienes para preparar en Part 2?",
+        "en": "How long do you prepare in Part 2?"
+       },
+       "options": [
+        "30 seconds",
+        "1 minute",
+        "2 minutes"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Un minuto, y puedes tomar notas.",
+        "en": "One minute, and you can make notes."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Qué parte tiene preguntas más abstractas?",
+        "en": "Which part has the most abstract questions?"
+       },
+       "options": [
+        "Part 1",
+        "Part 2",
+        "Part 3"
+       ],
+       "answer": 2,
+       "why": {
+        "es": "Part 3 discute ideas generales y sociales.",
+        "en": "Part 3 discusses general and social ideas."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s-part1",
+     "title": {
+      "es": "Part 1: la fórmula A-R-E",
+      "en": "Part 1: the A-R-E formula"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Responde en 2 a 4 oraciones (unos 15 a 25 segundos). Una respuesta de una palabra no muestra tu nivel; un discurso memorizado tampoco ayuda, porque el examinador lo nota.",
+       "en": "Answer in 2–4 sentences (about 15–25 seconds). A one-word answer doesn't show your level, and a memorised speech doesn't help either, because the examiner notices."
+      },
+      {
+       "t": "points",
+       "es": [
+        "A — Answer: responde directo.",
+        "R — Reason: di por qué.",
+        "E — Example / Extend: da un ejemplo o un detalle personal."
+       ],
+       "en": [
+        "A — Answer: answer directly.",
+        "R — Reason: say why.",
+        "E — Example / Extend: add an example or a personal detail."
+       ]
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "Q: Do you like cooking? — A: Yes, I really do. I find it relaxing after a long day, and I especially enjoy making dishes from my home country, like tamales at Christmas.",
+         "es": "P: ¿Te gusta cocinar? — R: Sí, mucho. Me relaja después de un día largo, y sobre todo disfruto preparar platillos de mi país, como tamales en Navidad."
+        },
+        {
+         "en": "Q: Do you work or are you a student? — A: I work as a project coordinator. I've been in this role for about two years, and what I like most is that no two days are the same.",
+         "es": "P: ¿Trabajas o estudias? — R: Trabajo como coordinador de proyectos. Llevo unos dos años en este puesto, y lo que más me gusta es que ningún día es igual."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Frases para empezar con naturalidad",
+        "en": "Natural ways to start"
+       },
+       "es": "«Well, to be honest...», «I'd say...», «It depends, but generally...», «Not really, because...».",
+       "en": "'Well, to be honest...', 'I'd say...', 'It depends, but generally...', 'Not really, because...'."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "Yes.",
+         "right": "Yes, I do. I find it relaxing, especially on weekends.",
+         "es": "Siempre agrega una razón o un detalle.",
+         "en": "Always add a reason or a detail."
+        },
+        {
+         "wrong": "I'm agree with that.",
+         "right": "I agree with that.",
+         "es": "Agree ya es verbo.",
+         "en": "Agree is already a verb."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuál es la mejor respuesta a «Do you like cooking?»",
+        "en": "Which is the best answer to 'Do you like cooking?'"
+       },
+       "options": [
+        "Yes.",
+        "Yes, I do. I find it relaxing after work, and I enjoy making dishes from my home country.",
+        "Cooking is an activity that involves preparing food with heat."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Responde, da razón y un detalle personal.",
+        "en": "It answers, gives a reason and a personal detail."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Cuánto debe durar una respuesta de Part 1?",
+        "en": "How long should a Part 1 answer usually be?"
+       },
+       "options": [
+        {
+         "es": "Una palabra",
+         "en": "One word"
+        },
+        {
+         "es": "2 a 4 oraciones",
+         "en": "2–4 sentences"
+        },
+        {
+         "es": "2 minutos",
+         "en": "2 minutes"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Lo suficiente para mostrar tu nivel sin alargarte.",
+        "en": "Enough to show your level without going on too long."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s-part2",
+     "title": {
+      "es": "Part 2: planea tu minuto",
+      "en": "Part 2: planning your minute"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "En el minuto de preparación escribe solo palabras clave para cada punto de la tarjeta. Después sigue el orden de la tarjeta y termina con la parte de «explain why», que es donde más vocabulario puedes mostrar.",
+       "en": "In the preparation minute, write only key words for each point on the card. Then follow the card's order and finish with the 'explain why' part, where you can show the most vocabulary."
+      },
+      {
+       "t": "template",
+       "title": {
+        "es": "Estructura para hablar 2 minutos",
+        "en": "Structure for a 2-minute talk"
+       },
+       "lines": [
+        "Intro: I'd like to talk about...",
+        "Point 1: This happened / I first saw it when...",
+        "Point 2 & 3: What I remember most is... / At that time I was...",
+        "Explain why: The reason it was so important to me is that...",
+        "Close: Looking back, I think..."
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Narra en pasado",
+        "en": "Tell it in the past"
+       },
+       "es": "Combina past simple (I went), past continuous (I was walking when...), past perfect (I had never seen...) y used to (I used to...). Es una oportunidad perfecta para mostrar rango gramatical.",
+       "en": "Mix the past simple (I went), past continuous (I was walking when...), past perfect (I had never seen...) and used to (I used to...). It is a perfect chance to show grammatical range."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "(Stop after 40 seconds.)",
+         "right": "Keep going with feelings, comparisons or what you learned.",
+         "es": "Si terminas antes, agrega detalles: cómo te sentiste, qué aprendiste, qué cambiarías.",
+         "en": "If you finish early, add details: how you felt, what you learned, what you would change."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cómo deben ser tus notas?",
+        "en": "What should your notes look like?"
+       },
+       "options": [
+        {
+         "es": "Oraciones completas",
+         "en": "Full sentences"
+        },
+        {
+         "es": "Palabras clave para cada punto",
+         "en": "Key words for each point"
+        },
+        {
+         "es": "Nada, empieza a hablar",
+         "en": "Nothing, just start"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Las palabras clave te guían sin que leas.",
+        "en": "Key words guide you without reading aloud."
+       }
+      },
+      {
+       "q": {
+        "es": "Si terminas antes de 2 minutos, debes...",
+        "en": "If you finish before 2 minutes, you should..."
+       },
+       "options": [
+        {
+         "es": "Detenerte y esperar",
+         "en": "Stop and wait"
+        },
+        {
+         "es": "Agregar detalles: sentimientos, comparaciones, lo que aprendiste",
+         "en": "Add details: feelings, comparisons, what you learned"
+        },
+        {
+         "es": "Repetir la pregunta",
+         "en": "Repeat the question"
+        }
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Aprovecha el tiempo para mostrar más lenguaje.",
+        "en": "Use the time to show more language."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s-part3",
+     "title": {
+      "es": "Part 3: opinar, comparar y especular",
+      "en": "Part 3: giving opinions, comparing and speculating"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "En Part 3 las preguntas son generales: la sociedad, el futuro, las diferencias entre generaciones. Da una idea general, apóyala con un ejemplo de tu país o tu experiencia, y cierra con un matiz.",
+       "en": "Part 3 questions are general: society, the future, differences between generations. Give a general idea, support it with an example from your country or experience, and finish with a nuance."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Función",
+         "Frases"
+        ],
+        "en": [
+         "Function",
+         "Phrases"
+        ]
+       },
+       "rows": [
+        [
+         {
+          "es": "Opinar",
+          "en": "Giving an opinion"
+         },
+         "I'd argue that... / From my perspective... / I'm convinced that..."
+        ],
+        [
+         {
+          "es": "Matizar",
+          "en": "Hedging"
+         },
+         "To some extent... / It depends on... / That's partly true, but..."
+        ],
+        [
+         {
+          "es": "Comparar épocas",
+          "en": "Comparing past and present"
+         },
+         "Compared to my parents' generation... / These days..., whereas in the past..."
+        ],
+        [
+         {
+          "es": "Especular sobre el futuro",
+          "en": "Speculating about the future"
+         },
+         "I imagine that... / It's likely that... will... / In the long run..."
+        ]
+       ]
+      },
+      {
+       "t": "examples",
+       "items": [
+        {
+         "en": "Q: Why do people like travelling to new places? — A: I'd say it's mainly about curiosity. People want to see how others live, and travelling is easier than ever. In Mexico, for example, budget airlines have made it possible for young people to visit places their parents never could. That said, I think some people travel more for photos than for the experience itself.",
+         "es": "P: ¿Por qué a la gente le gusta viajar a lugares nuevos? — R: Diría que es sobre todo por curiosidad. La gente quiere ver cómo viven otros, y viajar es más fácil que nunca. En México, por ejemplo, las aerolíneas de bajo costo permiten a los jóvenes visitar lugares que sus padres nunca pudieron. Dicho esto, creo que algunas personas viajan más por las fotos que por la experiencia."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Qué frase sirve para matizar?",
+        "en": "Which phrase is used for hedging?"
+       },
+       "options": [
+        "Definitely yes.",
+        "To some extent, yes, but it depends on...",
+        "No."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Matizar muestra pensamiento más complejo.",
+        "en": "Hedging shows more complex thinking."
+       }
+      },
+      {
+       "q": {
+        "es": "Para especular sobre el futuro puedes decir...",
+        "en": "To speculate about the future you can say..."
+       },
+       "options": [
+        "I'd imagine that in ten years...",
+        "Yesterday I...",
+        "I used to..."
+       ],
+       "answer": 0,
+       "why": {
+        "es": "I'd imagine / It's likely that... hablan del futuro.",
+        "en": "I'd imagine / It's likely that... talk about the future."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s-pron",
+     "title": {
+      "es": "Pronunciación para hispanohablantes",
+      "en": "Pronunciation for Spanish speakers"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Pronunciation se califica por qué tan fácil es entenderte, no por tener acento nativo. Estos son los sonidos que más cuestan a quienes hablamos español.",
+       "en": "Pronunciation is marked on how easy you are to understand, not on having a native accent. These are the sounds Spanish speakers find hardest."
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "espain, estudent",
+         "right": "Spain, student",
+         "es": "No agregues una «e» antes de s + consonante.",
+         "en": "Don't add an 'e' before s + consonant."
+        },
+        {
+         "wrong": "sheep = ship",
+         "right": "ship /ɪ/ vs sheep /iː/",
+         "es": "La i corta (live, ship) y la larga (leave, sheep) cambian el significado.",
+         "en": "The short i (live, ship) and the long one (leave, sheep) change the meaning."
+        },
+        {
+         "wrong": "work-ed (2 syllables)",
+         "right": "worked /wɜːkt/ (1 syllable)",
+         "es": "La terminación -ed solo agrega sílaba después de t o d: wanted, needed.",
+         "en": "The -ed ending only adds a syllable after t or d: wanted, needed."
+        },
+        {
+         "wrong": "wor, fac",
+         "right": "world, fact",
+         "es": "Pronuncia las consonantes finales.",
+         "en": "Pronounce final consonants."
+        },
+        {
+         "wrong": "berry = very",
+         "right": "very /v/ vs berry /b/",
+         "es": "La v se hace con los dientes sobre el labio inferior.",
+         "en": "Make v with your top teeth on your lower lip."
+        },
+        {
+         "wrong": "tink, dis",
+         "right": "think /θ/, this /ð/",
+         "es": "Para th, la lengua toca ligeramente los dientes.",
+         "en": "For th, your tongue lightly touches your teeth."
+        }
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Acentúa la sílaba correcta y habla en bloques",
+        "en": "Stress the right syllable and speak in chunks"
+       },
+       "es": "PHOtograph, phoTOgraphy, photoGRAphic: el acento cambia con la palabra. Habla en grupos de palabras con pausas naturales («In my opinion | the government should | invest more»): eso hace tu discurso mucho más claro.",
+       "en": "PHOtograph, phoTOgraphy, photoGRAphic: stress moves with the word. Speak in groups of words with natural pauses ('In my opinion | the government should | invest more'): it makes you much clearer."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuántas sílabas tiene «worked»?",
+        "en": "How many syllables does 'worked' have?"
+       },
+       "options": [
+        "1",
+        "2"
+       ],
+       "answer": 0,
+       "why": {
+        "es": "-ed después de k suena /t/ y no agrega sílaba.",
+        "en": "-ed after k sounds like /t/ and adds no syllable."
+       }
+      },
+      {
+       "q": {
+        "es": "¿Qué palabra lleva el acento en la segunda sílaba?",
+        "en": "Which word is stressed on the second syllable?"
+       },
+       "options": [
+        "PHOtograph",
+        "phoTOgraphy",
+        "TAble"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "pho-TO-gra-phy.",
+        "en": "pho-TO-gra-phy."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "skill": "vocab",
+   "title": {
+    "es": "Vocabulario",
+    "en": "Vocabulary"
+   },
+   "desc": {
+    "es": "Parafrasear, colocaciones y formación de palabras: lo que más sube tu Lexical Resource.",
+    "en": "Paraphrasing, collocations and word formation: what raises your Lexical Resource most."
+   },
+   "lessons": [
+    {
+     "id": "v-paraphrase",
+     "title": {
+      "es": "Parafrasear: la habilidad n.º 1 del IELTS",
+      "en": "Paraphrasing: the No. 1 IELTS skill"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Parafrasear es decir lo mismo con otras palabras. En Listening y Reading las respuestas aparecen parafraseadas; en Writing y Speaking parafrasear la pregunta muestra tu vocabulario.",
+       "en": "Paraphrasing means saying the same thing in other words. In Listening and Reading the answers appear paraphrased; in Writing and Speaking, paraphrasing the question shows your vocabulary."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Técnica",
+         "Original",
+         "Parafraseado"
+        ],
+        "en": [
+         "Technique",
+         "Original",
+         "Paraphrased"
+        ]
+       },
+       "rows": [
+        [
+         {
+          "es": "Sinónimos",
+          "en": "Synonyms"
+         },
+         "Many people work from home.",
+         "A large number of employees work remotely."
+        ],
+        [
+         {
+          "es": "Cambiar la forma de la palabra",
+          "en": "Change the word form"
+         },
+         "Prices increased significantly.",
+         "There was a significant increase in prices."
+        ],
+        [
+         {
+          "es": "Activa a pasiva",
+          "en": "Active to passive"
+         },
+         "Governments should fund education.",
+         "Education should be funded by governments."
+        ],
+        [
+         {
+          "es": "Cambiar el orden",
+          "en": "Change the order"
+         },
+         "Cities are growing because of migration.",
+         "Migration is causing cities to grow."
+        ]
+       ]
+      },
+      {
+       "t": "box",
+       "title": {
+        "es": "Cuidado con los sinónimos",
+        "en": "Be careful with synonyms"
+       },
+       "es": "No todos los sinónimos del diccionario sirven en cualquier contexto. «Big problem» → «serious problem» funciona; «huge problem» es informal; «gigantic problem» suena raro.",
+       "en": "Not every dictionary synonym works in every context. 'Big problem' → 'serious problem' works; 'huge problem' is informal; 'gigantic problem' sounds odd."
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "¿Cuál es la mejor paráfrasis de «Crime has increased in cities»?",
+        "en": "Which is the best paraphrase of 'Crime has increased in cities'?"
+       },
+       "options": [
+        "Crime has increased in cities.",
+        "There has been a rise in urban crime.",
+        "Cities are criminals."
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Cambia la estructura y usa urban como sinónimo de in cities.",
+        "en": "It changes the structure and uses urban for 'in cities'."
+       }
+      },
+      {
+       "q": {
+        "es": "En Reading, la pregunta dice «decline». En el texto probablemente leerás...",
+        "en": "In Reading, the question says 'decline'. In the text you will probably read..."
+       },
+       "options": [
+        "decline",
+        "a fall",
+        "an increase"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Las respuestas aparecen con sinónimos.",
+        "en": "Answers appear as synonyms."
+       }
+      }
+     ]
+    },
+    {
+     "id": "v-collocations",
+     "title": {
+      "es": "Colocaciones académicas",
+      "en": "Academic collocations"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Las colocaciones son combinaciones de palabras que suenan naturales juntas. Usarlas bien es una de las claves para banda 7 en Lexical Resource.",
+       "en": "Collocations are combinations of words that sound natural together. Using them well is one of the keys to band 7 in Lexical Resource."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Colocación",
+         "Significado",
+         "Ejemplo"
+        ],
+        "en": [
+         "Collocation",
+         "Meaning",
+         "Example"
+        ]
+       },
+       "rows": [
+        [
+         "make a decision",
+         {
+          "es": "tomar una decisión",
+          "en": "decide"
+         },
+         "Governments must make difficult decisions."
+        ],
+        [
+         "do research",
+         {
+          "es": "investigar",
+          "en": "investigate"
+         },
+         "Scientists have done extensive research on this."
+        ],
+        [
+         "raise awareness",
+         {
+          "es": "crear conciencia",
+          "en": "make people know"
+         },
+         "Campaigns can raise awareness of food waste."
+        ],
+        [
+         "address an issue",
+         {
+          "es": "atender un problema",
+          "en": "deal with a problem"
+         },
+         "Cities need to address the issue of housing."
+        ],
+        [
+         "play a key role",
+         {
+          "es": "tener un papel clave",
+          "en": "be very important"
+         },
+         "Parents play a key role in education."
+        ],
+        [
+         "have an impact on",
+         {
+          "es": "tener un impacto en",
+          "en": "affect"
+         },
+         "Technology has a major impact on jobs."
+        ],
+        [
+         "meet demand",
+         {
+          "es": "satisfacer la demanda",
+          "en": "supply enough"
+         },
+         "Farmers struggle to meet demand."
+        ],
+        [
+         "pose a threat to",
+         {
+          "es": "representar una amenaza para",
+          "en": "be dangerous for"
+         },
+         "Pollution poses a threat to wildlife."
+        ]
+       ]
+      },
+      {
+       "t": "mistakes",
+       "items": [
+        {
+         "wrong": "make research",
+         "right": "do research",
+         "es": "Research va con do, no con make.",
+         "en": "Research goes with do, not make."
+        },
+        {
+         "wrong": "do a decision",
+         "right": "make a decision",
+         "es": "Decision va con make.",
+         "en": "Decision goes with make."
+        },
+        {
+         "wrong": "rise awareness",
+         "right": "raise awareness",
+         "es": "Raise (con objeto), no rise.",
+         "en": "Raise (with an object), not rise."
+        }
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Completa: Campaigns can ___ awareness of climate change.",
+        "en": "Complete: Campaigns can ___ awareness of climate change."
+       },
+       "options": [
+        "rise",
+        "raise",
+        "make"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "La colocación es raise awareness.",
+        "en": "The collocation is raise awareness."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: Scientists have ___ extensive research.",
+        "en": "Complete: Scientists have ___ extensive research."
+       },
+       "options": [
+        "made",
+        "done",
+        "taken"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Do research.",
+        "en": "Do research."
+       }
+      }
+     ]
+    },
+    {
+     "id": "v-wordforms",
+     "title": {
+      "es": "Formación de palabras",
+      "en": "Word formation"
+     },
+     "minutes": 8,
+     "blocks": [
+      {
+       "t": "p",
+       "es": "Conocer las familias de palabras te permite parafrasear y evita errores como usar un adjetivo donde va un sustantivo.",
+       "en": "Knowing word families lets you paraphrase and avoids mistakes such as using an adjective where a noun is needed."
+      },
+      {
+       "t": "table",
+       "head": {
+        "es": [
+         "Sustantivo",
+         "Verbo",
+         "Adjetivo",
+         "Adverbio"
+        ],
+        "en": [
+         "Noun",
+         "Verb",
+         "Adjective",
+         "Adverb"
+        ]
+       },
+       "rows": [
+        [
+         "economy",
+         "economise",
+         "economic / economical",
+         "economically"
+        ],
+        [
+         "benefit",
+         "benefit",
+         "beneficial",
+         "beneficially"
+        ],
+        [
+         "significance",
+         "signify",
+         "significant",
+         "significantly"
+        ],
+        [
+         "development",
+         "develop",
+         "developed / developing",
+         "—"
+        ],
+        [
+         "efficiency",
+         "—",
+         "efficient",
+         "efficiently"
+        ]
+       ]
+      },
+      {
+       "t": "points",
+       "es": [
+        "Sustantivos: -tion, -ment, -ity, -ness, -ance / -ence.",
+        "Adjetivos: -al, -ive, -ful, -ous, -able.",
+        "Adverbios: casi siempre -ly.",
+        "Economic = de la economía; economical = que ahorra dinero."
+       ],
+       "en": [
+        "Nouns: -tion, -ment, -ity, -ness, -ance / -ence.",
+        "Adjectives: -al, -ive, -ful, -ous, -able.",
+        "Adverbs: usually -ly.",
+        "Economic = about the economy; economical = saving money."
+       ]
+      }
+     ],
+     "check": [
+      {
+       "q": {
+        "es": "Completa: Exercise is ___ for mental health.",
+        "en": "Complete: Exercise is ___ for mental health."
+       },
+       "options": [
+        "benefit",
+        "beneficial",
+        "beneficially"
+       ],
+       "answer": 1,
+       "why": {
+        "es": "Después de is va un adjetivo.",
+        "en": "After is comes an adjective."
+       }
+      },
+      {
+       "q": {
+        "es": "Completa: The ___ growth of the country slowed down.",
+        "en": "Complete: The ___ growth of the country slowed down."
+       },
+       "options": [
+        "economic",
+        "economical",
+        "economy"
+       ],
+       "answer": 0,
+       "why": {
+        "es": "Economic = relacionado con la economía.",
+        "en": "Economic = related to the economy."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

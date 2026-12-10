@@ -75,7 +75,7 @@ export async function render() {
         h('p', { class: 'small muted', style: { margin: 0 } }, t('home.planSub', { min: st.profile.dailyMinutes })),
         h('div', { class: 'goal-bar', role: 'progressbar', 'aria-valuenow': Math.round(goalPct), 'aria-valuemin': 0, 'aria-valuemax': 100 }, h('div', { style: { width: `${goalPct}%` } })),
         h('p', { class: 'tiny', style: { marginBottom: '12px' } }, goalPct >= 100 ? t('home.goalDone') : t('home.goalLeft', { n: Math.max(0, Math.round(st.profile.dailyMinutes - today.minutes)) })),
-        h('ul', { class: 'plan-list' }, plan.map((it) => h('li', {}, h('a', { class: `plan-item ${it.done ? 'done' : ''}`, href: it.href, style: { '--c': it.type === 'vocab' || it.type === 'diagnostic' ? 'var(--go)' : SKILL_COLOR[it.type] } },
+        h('ul', { class: 'plan-list' }, plan.map((it) => h('li', {}, h('a', { class: `plan-item ${it.done ? 'done' : ''}`, href: it.href, style: { '--c': it.type === 'vocab' || it.type === 'diagnostic' ? 'var(--go)' : it.type === 'lesson' ? 'var(--ink)' : SKILL_COLOR[it.type] } },
           h('span', { class: 'pi-ic' }, svgIcon(it.type === 'diagnostic' ? 'diagnostic' : it.type)),
           h('span', {}, h('div', { class: 'pi-title' }, it.title), h('div', { class: 'pi-meta' }, `${it.meta} · ${it.minutes} min`)),
           h('span', { class: 'pi-check', 'aria-label': it.done ? t('common.done') : '' }, it.done ? svgIcon('check') : null)))))),
